@@ -106006,13 +106006,22 @@ function App() {
             ...result.preached ? { status: "preached", datePreached: iso } : {},
             ...telling ? { preachings: [...(podium.preachings ?? []).filter((entry) => entry.date !== iso), telling] } : {}
           };
-          setOpen({ sermon: updated, filePath: open2.filePath });
-          setReopened((count2) => count2 + 1);
-          void window.api.writeSermon(updated, open2.filePath).then((written) => {
-            setOpen((current2) => current2 && current2.sermon.id === updated.id ? { sermon: updated, filePath: written.filePath } : current2);
-            if (result.preached) void window.api.keepHistory(written.filePath, { id: updated.id, datePreached: iso });
-            onSermonChanged();
-          });
+          const from2 = open2.filePath;
+          const reopen = (sermon, filePath) => {
+            setOpen({ sermon, filePath });
+            setReopened((count2) => count2 + 1);
+            setPodium(null);
+          };
+          void window.api.writeSermon(updated, from2).then(
+            async (written) => {
+              const fromFile = await window.api.readSermon(written.filePath).catch(() => null);
+              reopen(fromFile && fromFile.id === updated.id ? fromFile : { ...updated, updatedAt: written.updatedAt }, written.filePath);
+              if (result.preached) void window.api.keepHistory(written.filePath, { id: updated.id, datePreached: iso });
+              onSermonChanged();
+            },
+            () => reopen(updated, from2)
+          );
+          return;
         }
         setPodium(null);
       }

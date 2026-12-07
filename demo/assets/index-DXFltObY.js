@@ -1,4 +1,4 @@
-import { o as applyThemePreference, I as IS_MAC, m as fontFaceCss, F as FONT_SCHEME_BASE, v as describe, p as clientExports, q as jsxRuntimeExports, u as reactExports, w as LanguageRoot, x as FaultBoundary, P as PART_STOPPED, A as App, y as msg } from "./index-DvJUgx9n.js";
+import { o as applyThemePreference, I as IS_MAC, m as fontFaceCss, F as FONT_SCHEME_BASE, v as describe, p as clientExports, q as jsxRuntimeExports, u as reactExports, w as LanguageRoot, x as FaultBoundary, P as PART_STOPPED, A as App, y as msg } from "./index-D31no3IJ.js";
 applyThemePreference("system");
 if (IS_MAC) document.documentElement.classList.add("mac");
 const faces = document.createElement("style");
