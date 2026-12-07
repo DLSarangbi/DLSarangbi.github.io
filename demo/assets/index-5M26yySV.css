@@ -525,6 +525,11 @@
   .filter {
     filter: var(--tw-blur, ) var(--tw-brightness, ) var(--tw-contrast, ) var(--tw-grayscale, ) var(--tw-hue-rotate, ) var(--tw-invert, ) var(--tw-saturate, ) var(--tw-sepia, ) var(--tw-drop-shadow, );
   }
+
+  .select-all {
+    -webkit-user-select: all;
+    user-select: all;
+  }
 }
 
 @font-face {
@@ -2733,6 +2738,15 @@ select.field {
   font-family: ui-monospace, Menlo, Consolas, monospace;
   font-size: 11px;
   line-height: 1.45;
+}
+
+.fault-cover {
+  z-index: 60;
+  background: var(--surface);
+  place-items: center;
+  display: grid;
+  position: fixed;
+  inset: 0;
 }
 
 .app-empty__where {

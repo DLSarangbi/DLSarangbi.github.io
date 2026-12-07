@@ -16864,7 +16864,16 @@ const es = {
   "Rail (r)": "Barra lateral (r)",
   "Uses this computer’s settings": "Ajustes de este equipo",
   "The page’s font, SermonDesk’s own first, then those installed on this computer": "El tipo de letra de la página, primero los de SermonDesk y luego los instalados en este equipo",
-  "Included with SermonDesk": "Incluido con SermonDesk"
+  "Included with SermonDesk": "Incluido con SermonDesk",
+  "{name} in the sermon folder could not be read, so it has not been changed: {reason}": "No se pudo leer {name} en la carpeta de sermones, así que no se ha cambiado: {reason}",
+  "{name} is in iCloud and not on this computer yet, so it has not been changed. Try again once iCloud has downloaded it.": "{name} está en iCloud y todavía no está en este equipo, así que no se ha cambiado. Vuelve a intentarlo cuando iCloud lo haya descargado.",
+  "{name} in the sermon folder is not in a form SermonDesk can read, so it has not been changed. Correct it in a text editor, or move it out of the folder.": "{name}, en la carpeta de sermones, no tiene un formato que SermonDesk pueda leer, así que no se ha cambiado. Corrígelo en un editor de texto o sácalo de la carpeta.",
+  "Third-party notices": "Avisos de terceros",
+  "This part of the window stopped. Your sermons are safe.": "Esta parte de la ventana se ha detenido. Tus sermones están a salvo.",
+  "The open-source software SermonDesk is built on, with the licence each is used under.": "El software de código abierto sobre el que está creado SermonDesk, con la licencia con la que se usa cada uno.",
+  "This sermon contains formatting this version does not support ({field}). It opens read-only so the file is kept intact; a newer version of SermonDesk can edit it.": "Este sermón contiene formato que esta versión no admite ({field}). Se abre en solo lectura para que el archivo se conserve intacto; una versión más reciente de SermonDesk puede editarlo.",
+  "The podium stopped. Your sermon is safe. Leave, then click Preach to open the podium again.": "El púlpito se ha detenido. Tu sermón está a salvo. Sal y luego haz clic en Predicar para volver a abrir el púlpito.",
+  "The sermon changed elsewhere while it was being saved, so it was not saved. Your text is kept on this computer.": "El sermón cambió en otro lugar mientras se guardaba, así que no se guardó. Tu texto se conserva en este equipo."
 };
 const ko = {
   "Drag to move this picture": "끌어서 이 그림 이동",
@@ -18405,7 +18414,16 @@ const ko = {
   "Rail (r)": "레일 (r)",
   "Uses this computer’s settings": "이 컴퓨터의 설정을 따름",
   "The page’s font, SermonDesk’s own first, then those installed on this computer": "페이지 서체로, SermonDesk 자체 서체가 먼저, 그다음 이 컴퓨터에 설치된 서체가 나옵니다",
-  "Included with SermonDesk": "SermonDesk에 포함됨"
+  "Included with SermonDesk": "SermonDesk에 포함됨",
+  "{name} in the sermon folder could not be read, so it has not been changed: {reason}": "설교 폴더의 {name}을(를) 읽지 못해 변경하지 않았습니다: {reason}",
+  "{name} is in iCloud and not on this computer yet, so it has not been changed. Try again once iCloud has downloaded it.": "{name}은(는) iCloud에 있고 아직 이 컴퓨터에 없어 변경하지 않았습니다. iCloud에서 내려받은 뒤 다시 시도하세요.",
+  "{name} in the sermon folder is not in a form SermonDesk can read, so it has not been changed. Correct it in a text editor, or move it out of the folder.": "설교 폴더의 {name}은(는) SermonDesk가 읽을 수 있는 형식이 아니어서 변경하지 않았습니다. 텍스트 편집기에서 고치거나 폴더 밖으로 옮기세요.",
+  "Third-party notices": "타사 고지 사항",
+  "This part of the window stopped. Your sermons are safe.": "창의 이 부분이 멈췄습니다. 설교는 안전합니다.",
+  "The open-source software SermonDesk is built on, with the licence each is used under.": "SermonDesk의 바탕이 된 오픈 소스 소프트웨어와 각각에 적용되는 라이선스입니다.",
+  "This sermon contains formatting this version does not support ({field}). It opens read-only so the file is kept intact; a newer version of SermonDesk can edit it.": "이 설교에는 이 버전에서 지원하지 않는 서식({field})이 있습니다. 파일을 그대로 보존하도록 읽기 전용으로 열리며, 더 새로운 버전의 SermonDesk에서 편집할 수 있습니다.",
+  "The podium stopped. Your sermon is safe. Leave, then click Preach to open the podium again.": "강단이 멈췄습니다. 설교는 안전합니다. 나간 뒤 설교하기를 클릭해 강단을 다시 여세요.",
+  "The sermon changed elsewhere while it was being saved, so it was not saved. Your text is kept on this computer.": "저장하는 동안 다른 곳에서 설교가 변경되어 저장하지 않았습니다. 작성한 내용은 이 컴퓨터에 보관되어 있습니다."
 };
 const pt$3 = {
   "Drag to move this picture": "Arraste para mover esta imagem",
@@ -19946,7 +19964,16 @@ const pt$3 = {
   "Rail (r)": "Barra lateral (r)",
   "Uses this computer’s settings": "Usa os ajustes deste computador",
   "The page’s font, SermonDesk’s own first, then those installed on this computer": "A fonte da página, primeiro as do próprio SermonDesk, depois as instaladas neste computador",
-  "Included with SermonDesk": "Incluída no SermonDesk"
+  "Included with SermonDesk": "Incluída no SermonDesk",
+  "{name} in the sermon folder could not be read, so it has not been changed: {reason}": "Não foi possível ler {name} na pasta de sermões, então nada foi alterado: {reason}",
+  "{name} is in iCloud and not on this computer yet, so it has not been changed. Try again once iCloud has downloaded it.": "{name} está no iCloud e ainda não está neste computador, então nada foi alterado. Tente de novo quando o iCloud terminar de baixá-lo.",
+  "{name} in the sermon folder is not in a form SermonDesk can read, so it has not been changed. Correct it in a text editor, or move it out of the folder.": "{name} na pasta de sermões não está em um formato que o SermonDesk consiga ler, então nada foi alterado. Corrija-o em um editor de texto ou retire-o da pasta.",
+  "Third-party notices": "Avisos de terceiros",
+  "This part of the window stopped. Your sermons are safe.": "Esta parte da janela parou. Seus sermões estão seguros.",
+  "The open-source software SermonDesk is built on, with the licence each is used under.": "Os softwares de código aberto sobre os quais o SermonDesk foi construído, com a licença sob a qual cada um é usado.",
+  "This sermon contains formatting this version does not support ({field}). It opens read-only so the file is kept intact; a newer version of SermonDesk can edit it.": "Este sermão contém formatação que esta versão não suporta ({field}). Ele abre somente leitura para que o arquivo seja mantido intacto; uma versão mais recente do SermonDesk pode editá-lo.",
+  "The podium stopped. Your sermon is safe. Leave, then click Preach to open the podium again.": "O púlpito parou. Seu sermão está seguro. Saia e clique em Pregar para abrir o púlpito de novo.",
+  "The sermon changed elsewhere while it was being saved, so it was not saved. Your text is kept on this computer.": "O sermão foi alterado em outro lugar enquanto estava sendo salvo, por isso não foi salvo. Seu texto está guardado neste computador."
 };
 const fr$3 = {
   "Drag to move this picture": "Glissez pour déplacer cette image",
@@ -21487,7 +21514,16 @@ const fr$3 = {
   "Rail (r)": "Le rail (r)",
   "Uses this computer’s settings": "Réglages de cet ordinateur",
   "The page’s font, SermonDesk’s own first, then those installed on this computer": "La police de la page, d’abord celles de SermonDesk, puis celles installées sur cet ordinateur",
-  "Included with SermonDesk": "Fournies avec SermonDesk"
+  "Included with SermonDesk": "Fournies avec SermonDesk",
+  "{name} in the sermon folder could not be read, so it has not been changed: {reason}": "{name}, dans le dossier de sermons, n’a pas pu être lu ; il n’a donc pas été modifié : {reason}",
+  "{name} is in iCloud and not on this computer yet, so it has not been changed. Try again once iCloud has downloaded it.": "{name} est dans iCloud et pas encore sur cet ordinateur ; il n’a donc pas été modifié. Réessayez une fois qu’iCloud l’aura téléchargé.",
+  "{name} in the sermon folder is not in a form SermonDesk can read, so it has not been changed. Correct it in a text editor, or move it out of the folder.": "{name}, dans le dossier de sermons, n’est pas dans un format que SermonDesk peut lire ; il n’a donc pas été modifié. Corrigez-le dans un éditeur de texte, ou retirez-le du dossier.",
+  "Third-party notices": "Mentions de tiers",
+  "This part of the window stopped. Your sermons are safe.": "Cette partie de la fenêtre s’est arrêtée. Vos sermons sont en sécurité.",
+  "The open-source software SermonDesk is built on, with the licence each is used under.": "Les logiciels open source sur lesquels repose SermonDesk, avec la licence sous laquelle chacun est utilisé.",
+  "This sermon contains formatting this version does not support ({field}). It opens read-only so the file is kept intact; a newer version of SermonDesk can edit it.": "Ce sermon contient une mise en forme que cette version ne prend pas en charge ({field}). Il s’ouvre en lecture seule pour que le fichier reste intact ; une version plus récente de SermonDesk peut le modifier.",
+  "The podium stopped. Your sermon is safe. Leave, then click Preach to open the podium again.": "La chaire s’est arrêtée. Votre sermon est en sécurité. Quittez-la, puis cliquez sur Prêcher pour rouvrir la chaire.",
+  "The sermon changed elsewhere while it was being saved, so it was not saved. Your text is kept on this computer.": "Le sermon a été modifié ailleurs pendant son enregistrement ; il n’a donc pas été enregistré. Votre texte est gardé sur cet ordinateur."
 };
 const de$1 = {
   "Drag to move this picture": "Ziehen, um dieses Bild zu verschieben",
@@ -23028,7 +23064,16 @@ const de$1 = {
   "Rail (r)": "Leiste (r)",
   "Uses this computer’s settings": "Einstellungen des Computers",
   "The page’s font, SermonDesk’s own first, then those installed on this computer": "Die Schrift der Seite, zuerst die von SermonDesk, dann die auf diesem Rechner installierten Schriften",
-  "Included with SermonDesk": "In SermonDesk enthalten"
+  "Included with SermonDesk": "In SermonDesk enthalten",
+  "{name} in the sermon folder could not be read, so it has not been changed: {reason}": "{name} im Predigtordner konnte nicht gelesen werden und wurde daher nicht geändert: {reason}",
+  "{name} is in iCloud and not on this computer yet, so it has not been changed. Try again once iCloud has downloaded it.": "{name} liegt in iCloud und noch nicht auf diesem Computer und wurde daher nicht geändert. Versuchen Sie es erneut, sobald iCloud die Datei geladen hat.",
+  "{name} in the sermon folder is not in a form SermonDesk can read, so it has not been changed. Correct it in a text editor, or move it out of the folder.": "{name} im Predigtordner liegt nicht in einer Form vor, die SermonDesk lesen kann, und wurde daher nicht geändert. Korrigieren Sie die Datei in einem Texteditor oder verschieben Sie sie aus dem Ordner.",
+  "Third-party notices": "Hinweise zu Software von Drittanbietern",
+  "This part of the window stopped. Your sermons are safe.": "Dieser Teil des Fensters ist stehen geblieben. Ihre Predigten sind sicher.",
+  "The open-source software SermonDesk is built on, with the licence each is used under.": "Die Open-Source-Software, auf der SermonDesk aufbaut, mit der Lizenz, unter der sie jeweils verwendet wird.",
+  "This sermon contains formatting this version does not support ({field}). It opens read-only so the file is kept intact; a newer version of SermonDesk can edit it.": "Diese Predigt enthält Formatierungen, die diese Version nicht unterstützt ({field}). Sie wird schreibgeschützt geöffnet, damit die Datei unversehrt bleibt; eine neuere Version von SermonDesk kann sie bearbeiten.",
+  "The podium stopped. Your sermon is safe. Leave, then click Preach to open the podium again.": "Die Kanzel ist stehen geblieben. Ihre Predigt ist sicher. Verlassen Sie sie und klicken Sie dann auf Predigen, um die Kanzel erneut zu öffnen.",
+  "The sermon changed elsewhere while it was being saved, so it was not saved. Your text is kept on this computer.": "Die Predigt wurde während des Sicherns an anderer Stelle geändert und deshalb nicht gesichert. Ihr Text bleibt auf diesem Computer erhalten."
 };
 const zh = {
   "Drag to move this picture": "拖动以移动此图片",
@@ -24569,7 +24614,16 @@ const zh = {
   "Rail (r)": "侧栏 (r)",
   "Uses this computer’s settings": "使用这台电脑的设置",
   "The page’s font, SermonDesk’s own first, then those installed on this computer": "页面字体，先列出 SermonDesk 自带的字体，再列出这台电脑上安装的字体",
-  "Included with SermonDesk": "SermonDesk 自带"
+  "Included with SermonDesk": "SermonDesk 自带",
+  "{name} in the sermon folder could not be read, so it has not been changed: {reason}": "讲章文件夹中的 {name} 无法读取，因此未作更改：{reason}",
+  "{name} is in iCloud and not on this computer yet, so it has not been changed. Try again once iCloud has downloaded it.": "{name} 在 iCloud 中，尚未下载到这台电脑，因此未作更改。请等 iCloud 下载完成后重试。",
+  "{name} in the sermon folder is not in a form SermonDesk can read, so it has not been changed. Correct it in a text editor, or move it out of the folder.": "讲章文件夹中的 {name} 不是 SermonDesk 能读取的格式，因此未作更改。请在文本编辑器中更正，或将它移出该文件夹。",
+  "Third-party notices": "第三方声明",
+  "This part of the window stopped. Your sermons are safe.": "窗口的这一部分已停止。你的讲章安然无恙。",
+  "The open-source software SermonDesk is built on, with the licence each is used under.": "SermonDesk 所基于的开源软件，以及各自使用时所依据的许可证。",
+  "This sermon contains formatting this version does not support ({field}). It opens read-only so the file is kept intact; a newer version of SermonDesk can edit it.": "这篇讲章包含此版本不支持的格式（{field}）。它以只读方式打开，以保持文件完好；较新版本的 SermonDesk 可以编辑它。",
+  "The podium stopped. Your sermon is safe. Leave, then click Preach to open the podium again.": "讲台已停止。你的讲章安然无恙。请先离开，然后点按“讲道”重新打开讲台。",
+  "The sermon changed elsewhere while it was being saved, so it was not saved. Your text is kept on this computer.": "存储这篇讲章时，它在别处被更改了，因此没有存储。你的文字保留在这台电脑上。"
 };
 const ja = {
   "Drag to move this picture": "ドラッグしてこの画像を移動",
@@ -26110,7 +26164,16 @@ const ja = {
   "Rail (r)": "レール (r)",
   "Uses this computer’s settings": "このコンピュータの設定を使用",
   "The page’s font, SermonDesk’s own first, then those installed on this computer": "ページのフォント（先にSermonDesk付属のもの、次にこのコンピュータにインストールされているもの）",
-  "Included with SermonDesk": "SermonDeskに付属"
+  "Included with SermonDesk": "SermonDeskに付属",
+  "{name} in the sermon folder could not be read, so it has not been changed: {reason}": "説教フォルダの{name}を読み取れなかったため、変更していません：{reason}",
+  "{name} is in iCloud and not on this computer yet, so it has not been changed. Try again once iCloud has downloaded it.": "{name}は iCloud にあり、まだこのコンピュータにないため、変更していません。iCloud がダウンロードしたら、もう一度お試しください。",
+  "{name} in the sermon folder is not in a form SermonDesk can read, so it has not been changed. Correct it in a text editor, or move it out of the folder.": "説教フォルダの{name}は SermonDesk が読み取れる形式ではないため、変更していません。テキストエディタで修正するか、フォルダの外に移動してください。",
+  "Third-party notices": "サードパーティに関する通知",
+  "This part of the window stopped. Your sermons are safe.": "ウインドウのこの部分が停止しました。説教は無事です。",
+  "The open-source software SermonDesk is built on, with the licence each is used under.": "SermonDesk の基盤となっているオープンソースソフトウェアと、それぞれに適用されるライセンスです。",
+  "This sermon contains formatting this version does not support ({field}). It opens read-only so the file is kept intact; a newer version of SermonDesk can edit it.": "この説教には、このバージョンが対応していない書式（{field}）が含まれています。ファイルをそのまま保つため読み取り専用で開きます。新しいバージョンの SermonDesk なら編集できます。",
+  "The podium stopped. Your sermon is safe. Leave, then click Preach to open the podium again.": "講壇が停止しました。説教は無事です。いったん終了してから「説教する」をクリックして、講壇をもう一度開いてください。",
+  "The sermon changed elsewhere while it was being saved, so it was not saved. Your text is kept on this computer.": "保存中に説教が別の場所で変更されたため、保存されませんでした。本文はこのコンピュータに残っています。"
 };
 const tl = {
   "Drag to move this picture": "I-drag para ilipat ang larawang ito",
@@ -27651,7 +27714,16 @@ const tl = {
   "Rail (r)": "Ang rail (r)",
   "Uses this computer’s settings": "Setting ng computer na ito",
   "The page’s font, SermonDesk’s own first, then those installed on this computer": "Ang font ng pahina, una ang sariling font ng SermonDesk, saka ang mga naka-install sa computer na ito",
-  "Included with SermonDesk": "Kasama sa SermonDesk"
+  "Included with SermonDesk": "Kasama sa SermonDesk",
+  "{name} in the sermon folder could not be read, so it has not been changed: {reason}": "Hindi mabasa ang {name} sa folder ng mga sermon, kaya hindi ito binago: {reason}",
+  "{name} is in iCloud and not on this computer yet, so it has not been changed. Try again once iCloud has downloaded it.": "Nasa iCloud ang {name} at wala pa sa computer na ito, kaya hindi ito binago. Subukan ulit kapag na-download na ito ng iCloud.",
+  "{name} in the sermon folder is not in a form SermonDesk can read, so it has not been changed. Correct it in a text editor, or move it out of the folder.": "Wala sa anyong mababasa ng SermonDesk ang {name} sa folder ng mga sermon, kaya hindi ito binago. Itama ito sa isang text editor, o ilipat ito palabas ng folder.",
+  "Third-party notices": "Mga abiso ng third-party",
+  "This part of the window stopped. Your sermons are safe.": "Huminto ang bahaging ito ng window. Ligtas ang mga sermon mo.",
+  "The open-source software SermonDesk is built on, with the licence each is used under.": "Ang open-source software na pinagbatayan ng SermonDesk, kasama ang lisensiyang ginagamit para sa bawat isa.",
+  "This sermon contains formatting this version does not support ({field}). It opens read-only so the file is kept intact; a newer version of SermonDesk can edit it.": "May formatting ang sermong ito na hindi suportado ng bersyong ito ({field}). Nagbubukas ito nang read-only para manatiling buo ang file; mae-edit ito ng mas bagong bersyon ng SermonDesk.",
+  "The podium stopped. Your sermon is safe. Leave, then click Preach to open the podium again.": "Huminto ang pulpito. Ligtas ang sermon mo. Lumabas, saka i-click ang Mangaral para buksang muli ang pulpito.",
+  "The sermon changed elsewhere while it was being saved, so it was not saved. Your text is kept on this computer.": "Nabago ang sermon sa ibang lugar habang sine-save ito, kaya hindi ito na-save. Nakatago ang teksto mo sa computer na ito."
 };
 const id = {
   "Drag to move this picture": "Seret untuk memindahkan gambar ini",
@@ -29192,7 +29264,16 @@ const id = {
   "Rail (r)": "Lajur (r)",
   "Uses this computer’s settings": "Pengaturan komputer ini",
   "The page’s font, SermonDesk’s own first, then those installed on this computer": "Fon halaman, fon bawaan SermonDesk lebih dulu, lalu fon yang terpasang di komputer ini",
-  "Included with SermonDesk": "Bawaan SermonDesk"
+  "Included with SermonDesk": "Bawaan SermonDesk",
+  "{name} in the sermon folder could not be read, so it has not been changed: {reason}": "{name} di folder khotbah tidak dapat dibaca, sehingga tidak diubah: {reason}",
+  "{name} is in iCloud and not on this computer yet, so it has not been changed. Try again once iCloud has downloaded it.": "{name} ada di iCloud dan belum ada di komputer ini, sehingga tidak diubah. Coba lagi setelah iCloud mengunduhnya.",
+  "{name} in the sermon folder is not in a form SermonDesk can read, so it has not been changed. Correct it in a text editor, or move it out of the folder.": "{name} di folder khotbah tidak dalam bentuk yang dapat dibaca SermonDesk, sehingga tidak diubah. Perbaiki di editor teks, atau pindahkan keluar dari folder.",
+  "Third-party notices": "Pemberitahuan pihak ketiga",
+  "This part of the window stopped. Your sermons are safe.": "Bagian jendela ini berhenti. Khotbah Anda aman.",
+  "The open-source software SermonDesk is built on, with the licence each is used under.": "Perangkat lunak sumber terbuka yang menjadi dasar SermonDesk, beserta lisensi yang berlaku untuk masing-masing.",
+  "This sermon contains formatting this version does not support ({field}). It opens read-only so the file is kept intact; a newer version of SermonDesk can edit it.": "Khotbah ini berisi format yang tidak didukung versi ini ({field}). Khotbah dibuka hanya-baca agar berkasnya tetap utuh; versi SermonDesk yang lebih baru dapat menyuntingnya.",
+  "The podium stopped. Your sermon is safe. Leave, then click Preach to open the podium again.": "Mimbar berhenti. Khotbah Anda aman. Keluar, lalu klik Berkhotbah untuk membuka mimbar lagi.",
+  "The sermon changed elsewhere while it was being saved, so it was not saved. Your text is kept on this computer.": "Khotbah ini diubah di tempat lain saat sedang disimpan, sehingga tidak disimpan. Teks Anda tersimpan di komputer ini."
 };
 const ru = {
   "Drag to move this picture": "Перетащите, чтобы переместить это изображение",
@@ -30733,7 +30814,16 @@ const ru = {
   "Rail (r)": "Боковая панель (r)",
   "Uses this computer’s settings": "Используются настройки этого компьютера",
   "The page’s font, SermonDesk’s own first, then those installed on this computer": "Шрифт страницы: сначала собственные шрифты SermonDesk, затем установленные на этом компьютере",
-  "Included with SermonDesk": "Входит в SermonDesk"
+  "Included with SermonDesk": "Входит в SermonDesk",
+  "{name} in the sermon folder could not be read, so it has not been changed: {reason}": "Не удалось прочитать {name} в папке проповедей, поэтому ничего не изменено: {reason}",
+  "{name} is in iCloud and not on this computer yet, so it has not been changed. Try again once iCloud has downloaded it.": "{name} хранится в iCloud и ещё не загружен на этот компьютер, поэтому ничего не изменено. Повторите попытку, когда iCloud завершит загрузку.",
+  "{name} in the sermon folder is not in a form SermonDesk can read, so it has not been changed. Correct it in a text editor, or move it out of the folder.": "{name} в папке проповедей записан в виде, который SermonDesk не может прочитать, поэтому ничего не изменено. Исправьте его в текстовом редакторе или переместите из папки.",
+  "Third-party notices": "Сведения о стороннем ПО",
+  "This part of the window stopped. Your sermons are safe.": "Эта часть окна перестала работать. Ваши проповеди в безопасности.",
+  "The open-source software SermonDesk is built on, with the licence each is used under.": "Программы с открытым исходным кодом, на которых построен SermonDesk, и лицензия, по которой используется каждая из них.",
+  "This sermon contains formatting this version does not support ({field}). It opens read-only so the file is kept intact; a newer version of SermonDesk can edit it.": "В этой проповеди есть форматирование, которое эта версия не поддерживает ({field}). Проповедь открывается только для чтения, чтобы файл остался нетронутым; более новая версия SermonDesk сможет её редактировать.",
+  "The podium stopped. Your sermon is safe. Leave, then click Preach to open the podium again.": "Кафедра перестала работать. Ваша проповедь в безопасности. Выйдите, затем нажмите «Проповедовать», чтобы снова открыть кафедру.",
+  "The sermon changed elsewhere while it was being saved, so it was not saved. Your text is kept on this computer.": "Проповедь была изменена в другом месте во время сохранения, поэтому она не сохранена. Ваш текст сохранён на этом компьютере."
 };
 const sw = {
   "Drag to move this picture": "Buruta kuhamisha picha hii",
@@ -32274,7 +32364,16 @@ const sw = {
   "Rail (r)": "Upau (r)",
   "Uses this computer’s settings": "Mipangilio ya kompyuta hii",
   "The page’s font, SermonDesk’s own first, then those installed on this computer": "Fonti ya ukurasa, za SermonDesk kwanza, kisha zile zilizosakinishwa kwenye kompyuta hii",
-  "Included with SermonDesk": "Imo ndani ya SermonDesk"
+  "Included with SermonDesk": "Imo ndani ya SermonDesk",
+  "{name} in the sermon folder could not be read, so it has not been changed: {reason}": "{name} iliyo kwenye folda ya mahubiri haikuweza kusomwa, kwa hivyo haijabadilishwa: {reason}",
+  "{name} is in iCloud and not on this computer yet, so it has not been changed. Try again once iCloud has downloaded it.": "{name} iko kwenye iCloud na bado haipo kwenye kompyuta hii, kwa hivyo haijabadilishwa. Jaribu tena iCloud itakapokuwa imeipakua.",
+  "{name} in the sermon folder is not in a form SermonDesk can read, so it has not been changed. Correct it in a text editor, or move it out of the folder.": "{name} iliyo kwenye folda ya mahubiri haiko katika muundo ambao SermonDesk inaweza kusoma, kwa hivyo haijabadilishwa. Irekebishe kwenye kihariri cha maandishi, au iondoe kwenye folda.",
+  "Third-party notices": "Taarifa za wahusika wengine",
+  "This part of the window stopped. Your sermons are safe.": "Sehemu hii ya dirisha imesimama. Mahubiri yako yako salama.",
+  "The open-source software SermonDesk is built on, with the licence each is used under.": "Programu huria ambazo SermonDesk imejengwa juu yake, pamoja na leseni ambayo kila moja inatumika chini yake.",
+  "This sermon contains formatting this version does not support ({field}). It opens read-only so the file is kept intact; a newer version of SermonDesk can edit it.": "Mahubiri haya yana uumbizaji ambao toleo hili halitumii ({field}). Yanafunguka kwa kusoma tu ili faili ibaki kama ilivyo; toleo jipya zaidi la SermonDesk linaweza kuyahariri.",
+  "The podium stopped. Your sermon is safe. Leave, then click Preach to open the podium again.": "Mimbari imesimama. Mahubiri yako yako salama. Ondoka, kisha bofya Hubiri ili kufungua mimbari tena.",
+  "The sermon changed elsewhere while it was being saved, so it was not saved. Your text is kept on this computer.": "Mahubiri yalibadilika mahali pengine yalipokuwa yakihifadhiwa, kwa hiyo hayakuhifadhiwa. Maandishi yako yamewekwa kwenye kompyuta hii."
 };
 const vi$2 = {
   " · in {group}": " · trong {group}",
@@ -33815,7 +33914,16 @@ const vi$2 = {
   "Rail (r)": "Thanh bên (r)",
   "Uses this computer’s settings": "Cài đặt của máy này",
   "The page’s font, SermonDesk’s own first, then those installed on this computer": "Phông chữ của trang, trước hết là phông riêng của SermonDesk, sau đó là các phông đã cài trên máy tính này",
-  "Included with SermonDesk": "Có sẵn trong SermonDesk"
+  "Included with SermonDesk": "Có sẵn trong SermonDesk",
+  "{name} in the sermon folder could not be read, so it has not been changed: {reason}": "Không đọc được {name} trong thư mục bài giảng, nên tệp này chưa bị thay đổi: {reason}",
+  "{name} is in iCloud and not on this computer yet, so it has not been changed. Try again once iCloud has downloaded it.": "{name} đang ở trong iCloud và chưa có trên máy tính này, nên tệp này chưa bị thay đổi. Hãy thử lại khi iCloud đã tải tệp về.",
+  "{name} in the sermon folder is not in a form SermonDesk can read, so it has not been changed. Correct it in a text editor, or move it out of the folder.": "{name} trong thư mục bài giảng không ở dạng SermonDesk đọc được, nên tệp này chưa bị thay đổi. Hãy sửa tệp trong một trình soạn thảo văn bản, hoặc chuyển tệp ra khỏi thư mục.",
+  "Third-party notices": "Thông báo của bên thứ ba",
+  "This part of the window stopped. Your sermons are safe.": "Phần này của cửa sổ đã dừng. Các bài giảng của bạn vẫn an toàn.",
+  "The open-source software SermonDesk is built on, with the licence each is used under.": "Các phần mềm mã nguồn mở mà SermonDesk được xây dựng trên đó, cùng giấy phép sử dụng của từng phần mềm.",
+  "This sermon contains formatting this version does not support ({field}). It opens read-only so the file is kept intact; a newer version of SermonDesk can edit it.": "Bài giảng này có định dạng mà phiên bản này không hỗ trợ ({field}). Bài giảng mở ở chế độ chỉ đọc để giữ nguyên tệp; phiên bản SermonDesk mới hơn có thể chỉnh sửa nó.",
+  "The podium stopped. Your sermon is safe. Leave, then click Preach to open the podium again.": "Bục giảng đã dừng. Bài giảng của bạn vẫn an toàn. Hãy rời đi, rồi bấm Giảng để mở lại bục giảng.",
+  "The sermon changed elsewhere while it was being saved, so it was not saved. Your text is kept on this computer.": "Bài giảng đã bị thay đổi ở nơi khác trong lúc đang được lưu, nên chưa được lưu. Văn bản của bạn được giữ trên máy tính này."
 };
 const uk = {
   " · in {group}": " · у групі «{group}»",
@@ -35356,7 +35464,16 @@ const uk = {
   "Rail (r)": "Бічна панель (r)",
   "Uses this computer’s settings": "Параметри цього комп’ютера",
   "The page’s font, SermonDesk’s own first, then those installed on this computer": "Шрифт сторінки: спершу власні шрифти SermonDesk, потім установлені на цьому комп’ютері",
-  "Included with SermonDesk": "Входить до SermonDesk"
+  "Included with SermonDesk": "Входить до SermonDesk",
+  "{name} in the sermon folder could not be read, so it has not been changed: {reason}": "{name} у теці проповідей не вдалося прочитати, тож його не змінено: {reason}",
+  "{name} is in iCloud and not on this computer yet, so it has not been changed. Try again once iCloud has downloaded it.": "{name} зберігається в iCloud, і на цьому комп’ютері його ще немає, тож його не змінено. Спробуйте ще раз, коли iCloud його завантажить.",
+  "{name} in the sermon folder is not in a form SermonDesk can read, so it has not been changed. Correct it in a text editor, or move it out of the folder.": "{name} у теці проповідей має формат, який SermonDesk не може прочитати, тож його не змінено. Виправте його в текстовому редакторі або перемістіть із теки.",
+  "Third-party notices": "Повідомлення третіх сторін",
+  "This part of the window stopped. Your sermons are safe.": "Ця частина вікна зупинилася. Ваші проповіді в безпеці.",
+  "The open-source software SermonDesk is built on, with the licence each is used under.": "Програмне забезпечення з відкритим кодом, на якому побудовано SermonDesk, і ліцензія, за якою використовується кожне з них.",
+  "This sermon contains formatting this version does not support ({field}). It opens read-only so the file is kept intact; a newer version of SermonDesk can edit it.": "Ця проповідь містить форматування, яке ця версія не підтримує ({field}). Вона відкривається лише для читання, щоб файл лишився незмінним; новіша версія SermonDesk може її редагувати.",
+  "The podium stopped. Your sermon is safe. Leave, then click Preach to open the podium again.": "Кафедра зупинилася. Ваша проповідь у безпеці. Вийдіть, а тоді натисніть «Проповідувати», щоб знову відкрити кафедру.",
+  "The sermon changed elsewhere while it was being saved, so it was not saved. Your text is kept on this computer.": "Поки проповідь зберігалася, її змінено в іншому місці, тому її не збережено. Ваш текст збережено на цьому комп’ютері."
 };
 const zhHant = {
   "Drag to move this picture": "拖曳以移動此圖片",
@@ -36897,7 +37014,16 @@ const zhHant = {
   "Rail (r)": "側欄 (r)",
   "Uses this computer’s settings": "使用這台電腦的設定",
   "The page’s font, SermonDesk’s own first, then those installed on this computer": "頁面的字體，先列出 SermonDesk 內建的字體，再列出這台電腦已安裝的字體",
-  "Included with SermonDesk": "SermonDesk 內建"
+  "Included with SermonDesk": "SermonDesk 內建",
+  "{name} in the sermon folder could not be read, so it has not been changed: {reason}": "講章資料夾中的{name}無法讀取，因此未作更改：{reason}",
+  "{name} is in iCloud and not on this computer yet, so it has not been changed. Try again once iCloud has downloaded it.": "{name}在 iCloud 中，尚未存到這台電腦上，因此未作更改。請在 iCloud 下載它之後再試一次。",
+  "{name} in the sermon folder is not in a form SermonDesk can read, so it has not been changed. Correct it in a text editor, or move it out of the folder.": "講章資料夾中的{name}不是 SermonDesk 能讀取的格式，因此未作更改。請用文字編輯器修正，或將它移出資料夾。",
+  "Third-party notices": "第三方聲明",
+  "This part of the window stopped. Your sermons are safe.": "視窗的這個部分已停止。你的講章安全無虞。",
+  "The open-source software SermonDesk is built on, with the licence each is used under.": "SermonDesk 所使用的開放原始碼軟體，以及各自採用的授權。",
+  "This sermon contains formatting this version does not support ({field}). It opens read-only so the file is kept intact; a newer version of SermonDesk can edit it.": "此講章含有此版本不支援的格式（{field}）。講章以唯讀開啟，以保持檔案完整；較新版本的 SermonDesk 可以編輯它。",
+  "The podium stopped. Your sermon is safe. Leave, then click Preach to open the podium again.": "講台已停止。你的講章安全無虞。請先離開，然後按一下「講道」再次打開講台。",
+  "The sermon changed elsewhere while it was being saved, so it was not saved. Your text is kept on this computer.": "講章在儲存時於別處被更改了，因此沒有儲存。你的文字已保留在這台電腦上。"
 };
 const esWindows = {
   "Font": "Fuente",
@@ -37052,7 +37178,8 @@ const deWindows = {
   "Paste": "Einfügen",
   "Paste without formatting": "Ohne Formatierung einfügen",
   "A picture from a file, with a caption. Pictures can also be pasted or dropped onto the page": "Ein Bild aus einer Datei, mit einer Bildunterschrift. Bilder lassen sich auch einfügen oder auf die Seite ziehen",
-  "The page’s font, SermonDesk’s own first, then those installed on this computer": "Die Schriftart der Seite, zuerst die von SermonDesk, dann die, die auf diesem Computer installiert sind"
+  "The page’s font, SermonDesk’s own first, then those installed on this computer": "Die Schriftart der Seite, zuerst die von SermonDesk, dann die, die auf diesem Computer installiert sind",
+  "The sermon changed elsewhere while it was being saved, so it was not saved. Your text is kept on this computer.": "Die Predigt wurde an anderer Stelle geändert, während sie gespeichert wurde, deshalb wurde sie nicht gespeichert. Ihr Text bleibt auf diesem Computer erhalten."
 };
 const idWindows = {
   "Ctrl+Z undoes one at a time": "Ctrl+Z membatalkan satu per satu",
@@ -37259,7 +37386,8 @@ const zhWindows = {
   "Undo 1 change": "撤消1处更改",
   "Undo list": "撤消列表",
   "Undo: {change} (Ctrl+Z)": "撤消：{change} (Ctrl+Z)",
-  "Press Enter to close · *asterisks* for italics": "按 Enter 关闭 · *星号*表示倾斜"
+  "Press Enter to close · *asterisks* for italics": "按 Enter 关闭 · *星号*表示倾斜",
+  "The sermon changed elsewhere while it was being saved, so it was not saved. Your text is kept on this computer.": "保存过程中，讲章在别处被更改了，因此没有保存。你的文字已保留在这台电脑上。"
 };
 const zhHantWindows = {
   "Ctrl+Z undoes one at a time": "Ctrl+Z 逐步復原",
@@ -37947,11 +38075,18 @@ function inlineSpans(block) {
   if (block.type === "table") return [];
   if (block.type === "image") return block.content ? [{ text: block.content }] : [];
   if (block.inline && block.inline.length > 0) return block.inline;
-  if (block.paragraphs && block.paragraphs.length > 0) {
-    const first2 = block.content.split(/\n\n/)[0] ?? "";
+  if (Array.isArray(block.paragraphs)) {
+    const first2 = firstParagraphText(block.content, block.paragraphs);
     return first2 ? [{ text: first2 }] : [];
   }
   return block.content ? [{ text: block.content }] : [];
+}
+function firstParagraphText(content, paragraphs2) {
+  const text = typeof content === "string" ? content : "";
+  const tail = paragraphs2.length > 0 ? flattenBody("", paragraphs2) : "";
+  if (tail === "") return text;
+  if (text.endsWith(tail)) return text.slice(0, text.length - tail.length);
+  return text.split(/\n\n/)[0] ?? "";
 }
 function paragraphsFromSpans(spans) {
   const groups = [];
@@ -37986,7 +38121,7 @@ function bodyParagraphs(block) {
     ...block.margin ? { margin: block.margin } : {},
     ...block.align ? { align: block.align } : {}
   };
-  if (block.paragraphs && block.paragraphs.length > 0) {
+  if (Array.isArray(block.paragraphs)) {
     const spans = inlineSpans(block);
     const first22 = { text: plainFromInline(spans), ...hasEmphasis(spans) ? { inline: spans } : {}, ...style2 };
     return [first22, ...block.paragraphs];
@@ -38022,25 +38157,25 @@ function groupListBlocks(blocks) {
 }
 function paragraphTree(paragraphs2) {
   const roots = [];
-  const open = [];
+  const open2 = [];
   for (const paragraph of paragraphs2) {
     const node = { paragraph, children: [] };
     if (!paragraph.list) {
       roots.push(node);
-      open.length = 0;
+      open2.length = 0;
       continue;
     }
-    open.length = Math.min(open.length, Math.max(0, paragraph.level ?? 0));
-    const parent = open[open.length - 1];
+    open2.length = Math.min(open2.length, Math.max(0, paragraph.level ?? 0));
+    const parent = open2[open2.length - 1];
     (parent ? parent.children : roots).push(node);
-    open.push(node);
+    open2.push(node);
   }
   return roots;
 }
 function flattenBody(first2, rest) {
   const counts = [];
   const lines = rest.map((paragraph) => {
-    const level = Math.max(0, paragraph.level ?? 0);
+    const level = Math.max(0, Math.min(8, Math.floor(Number(paragraph.level) || 0)));
     counts.length = level + 1;
     counts[level] = paragraph.list === "number" ? (counts[level] ?? 0) + 1 : 0;
     const marker = paragraph.list === "bullet" ? "• " : paragraph.list === "number" ? `${counts[level]}. ` : "";
@@ -38156,9 +38291,65 @@ function flattenForSearch(sermon) {
   }
   return parts.join("\n");
 }
+const TEXT_FIELDS = ["id", "type", "content", "inline", "paragraphs", "align", "style", "margin"];
+const TYPED_FIELDS = [...TEXT_FIELDS, "pageBreakBefore", "lineSpacing", "spaceAfter", "heading", "headingInline", "headingAlign"];
+const EDITOR_FIELDS = {
+  point: /* @__PURE__ */ new Set([...TYPED_FIELDS, "minutes", "level"]),
+  illustration: /* @__PURE__ */ new Set([...TYPED_FIELDS, "illustrationId"]),
+  application: new Set(TYPED_FIELDS),
+  reflection: new Set(TYPED_FIELDS),
+  note: new Set(TYPED_FIELDS),
+  freeform: /* @__PURE__ */ new Set([...TEXT_FIELDS, "list"]),
+  scripture: /* @__PURE__ */ new Set(["id", "type", "ref", "translation", "text", "pageBreakBefore"]),
+  table: /* @__PURE__ */ new Set(["id", "type", "rows", "header", "widths", "content", "pageBreakBefore"]),
+  image: /* @__PURE__ */ new Set(["id", "type", "src", "content", "width", "align", "pageBreakBefore"])
+};
+function carryUnknownFields(next, previous) {
+  if (previous.length === 0) return next;
+  const before = new Map(previous.map((block) => [block.id, block]));
+  return next.map((block) => {
+    const old = before.get(block.id);
+    const managed = EDITOR_FIELDS[block.type];
+    if (!old || old.type !== block.type || !managed) return block;
+    const carried = {};
+    for (const [key2, value] of Object.entries(old)) {
+      if (!managed.has(key2) && !(key2 in block)) carried[key2] = value;
+    }
+    return Object.keys(carried).length > 0 ? { ...block, ...carried } : block;
+  });
+}
+const SPAN_FIELDS = /* @__PURE__ */ new Set(["text", "note", "link", "styles"]);
+const STYLE_FIELDS = /* @__PURE__ */ new Set(["bold", "italic", "underline", "strike", "highlight", "color", "size", "script", "key"]);
+const PARAGRAPH_FIELDS = /* @__PURE__ */ new Set(["text", "inline", "list", "level", "align", "style", "margin"]);
+const CELL_FIELDS = /* @__PURE__ */ new Set(["text", "inline"]);
+function unknownNestedField(sermon) {
+  const unknownIn = (value, known) => {
+    if (!value || typeof value !== "object") return null;
+    return Object.keys(value).find((key2) => !known.has(key2)) ?? null;
+  };
+  const inSpans = (spans) => {
+    if (!Array.isArray(spans)) return null;
+    for (const span of spans) {
+      const own = unknownIn(span, SPAN_FIELDS);
+      if (own) return `span.${own}`;
+      const style2 = unknownIn(span?.styles, STYLE_FIELDS);
+      if (style2) return `span.styles.${style2}`;
+    }
+    return null;
+  };
+  for (const block of sermon.blocks) {
+    const found2 = inSpans(block["inline"]) ?? inSpans(block["headingInline"]) ?? (Array.isArray(block["paragraphs"]) ? block["paragraphs"].reduce((hit, paragraph) => hit ?? (unknownIn(paragraph, PARAGRAPH_FIELDS) ? `paragraph.${unknownIn(paragraph, PARAGRAPH_FIELDS)}` : inSpans(paragraph?.inline)), null) : null) ?? (Array.isArray(block["rows"]) ? block["rows"].flat().reduce((hit, cell) => hit ?? (unknownIn(cell, CELL_FIELDS) ? `cell.${unknownIn(cell, CELL_FIELDS)}` : inSpans(cell?.inline)), null) : null);
+    if (found2) return found2;
+  }
+  return null;
+}
 function whyReadOnly(sermon, t2 = translator("en")) {
   if (sermon.fileVersion > SERMON_FILE_VERSION) {
     return t2("This sermon was written by a newer version of SermonDesk (file version {version}). It opens read-only so nothing is lost; update SermonDesk to edit it.", { version: sermon.fileVersion });
+  }
+  const nested = unknownNestedField(sermon);
+  if (nested) {
+    return t2("This sermon contains formatting this version does not support ({field}). It opens read-only so the file is kept intact; a newer version of SermonDesk can edit it.", { field: nested });
   }
   const foreign = sermon.blocks.filter((block) => block.type === "freeform" && typeof block.from === "string");
   if (foreign.length > 0) {
@@ -39518,6 +39709,26 @@ const DEFAULT_OUTLINE_OPTIONS = {
 };
 const DEFAULT_PAGE_OPTIONS = { paper: "letter", margin: "normal" };
 const PLAIN = { marks: false, noteMarks: true, blanks: false };
+const HIGHLIGHTS = ["yellow", "green", "blue", "pink"];
+const INK_COLORS = ["red", "blue", "green", "gray"];
+function isHighlight(value) {
+  return typeof value === "string" && HIGHLIGHTS.includes(value);
+}
+function isInkColor(value) {
+  return typeof value === "string" && INK_COLORS.includes(value);
+}
+const HIGHLIGHT_INFO = {
+  yellow: { label: msg("Yellow"), print: "#fde68a" },
+  green: { label: msg("Green"), print: "#bbf7d0" },
+  blue: { label: msg("Blue"), print: "#bfdbfe" },
+  pink: { label: msg("Pink"), print: "#fbcfe8" }
+};
+const INK_INFO = {
+  red: { label: msg("Red"), print: "#b91c1c" },
+  blue: { label: msg("Blue"), print: "#1d4ed8" },
+  green: { label: msg("Green"), print: "#15803d" },
+  gray: { label: msg("Grey"), print: "#6b7280" }
+};
 const PAGE_MARK = "<!--page-->";
 function shortLink(link) {
   return link.replace(/^https?:\/\//i, "").replace(/^mailto:/i, "").replace(/\/$/, "");
@@ -39559,14 +39770,14 @@ function spanHtml(span, flags) {
   if (styles.script) html = styles.script === "sub" ? `<sub>${html}</sub>` : `<sup>${html}</sup>`;
   const points2 = sizeInPoints(styles.size);
   if (points2 !== null) html = `<span style="font-size: ${sizeAsEm(points2)}">${html}</span>`;
-  if (flags.marks && styles.color) html = `<span class="ink-${styles.color}">${html}</span>`;
-  if (flags.marks && styles.highlight) html = `<mark class="hl-${styles.highlight}">${html}</mark>`;
+  if (flags.marks && isInkColor(styles.color)) html = `<span class="ink-${styles.color}">${html}</span>`;
+  if (flags.marks && isHighlight(styles.highlight)) html = `<mark class="hl-${styles.highlight}">${html}</mark>`;
   const link = safeLink(span.link);
   if (link) html = `<a href="${escapeHtml(link)}">${html}</a><span class="link-url">${escapeHtml(shortLink(link))}</span>`;
   if (span.note !== void 0 && flags.noteMarks) html += '<sup class="fn"></sup>';
   return html;
 }
-function cutHtml(spans, flags, cuts, open, close2) {
+function cutHtml(spans, flags, cuts, open2, close2) {
   const sorted = [...new Set((cuts ?? []).filter((cut2) => cut2 >= 0))].sort((a2, b2) => a2 - b2);
   const startsPage = sorted[0] === 0;
   const pieces = [];
@@ -39579,11 +39790,22 @@ function cutHtml(spans, flags, cuts, open, close2) {
     consumed = cut2;
   }
   pieces.push(rest);
-  return pieces.map((piece, i2) => `${open(i2 === 0 ? startsPage : true)}${piece.map((span) => spanHtml(span, flags)).join("")}${close2}`).join("\n");
+  return pieces.map((piece, i2) => `${open2(i2 === 0 ? startsPage : true)}${piece.map((span) => spanHtml(span, flags)).join("")}${close2}`).join("\n");
 }
 function imageUrl(src) {
-  if (/^(data|blob|https?):/.test(src)) return src;
-  return `sermon://image/${src.split("/").map(encodeURIComponent).join("/")}`;
+  if (/^(data:image\/|blob:)/i.test(src)) return src;
+  return `sermon://image/${String(src).split("/").map(encodeURIComponent).join("/")}`;
+}
+const ALIGNMENTS = /* @__PURE__ */ new Set(["left", "center", "right", "justify"]);
+function alignmentOf$1(value) {
+  return typeof value === "string" && ALIGNMENTS.has(value) ? value : void 0;
+}
+function numberOf(value) {
+  return typeof value === "number" && Number.isFinite(value) ? value : void 0;
+}
+function pointLevel(block) {
+  const level = block.type === "point" ? block.level : void 0;
+  return level === 2 || level === 3 ? level : void 0;
 }
 function formatDate$3(iso, locale, options = { year: "numeric", month: "long", day: "numeric" }) {
   if (!iso) return "";
@@ -39598,7 +39820,7 @@ function visible$1(sermon, view) {
   return sermon.blocks.filter((block) => isVisibleIn(block, view));
 }
 function headingAlignAttr(block) {
-  const align = headingAlignOf(block);
+  const align = alignmentOf$1(headingAlignOf(block));
   return align ? ` style="text-align: ${align}"` : "";
 }
 function headingHtml(block, flags) {
@@ -39615,11 +39837,14 @@ function lineFor$1(block) {
 function alignAttr(block) {
   const spaced = block.type === "table" || block.type === "image" || block.type === "scripture" ? null : block;
   const headed2 = block.type === "point" || block.type === "illustration" || block.type === "application" || block.type === "reflection" || block.type === "note";
+  const align = alignmentOf$1(block.align);
+  const lineSpacing = numberOf(spaced?.lineSpacing);
+  const spaceAfter = numberOf(spaced?.spaceAfter);
   const rules = [
-    ...block.align && !headed2 ? [`text-align: ${block.align}`] : [],
+    ...align && !headed2 ? [`text-align: ${align}`] : [],
     ...block.pageBreakBefore ? ["break-before: page"] : [],
-    ...spaced?.lineSpacing ? [`line-height: ${spaced.lineSpacing}`] : [],
-    ...spaced?.spaceAfter ? [`margin-bottom: ${0.7 + spaced.spaceAfter}em`] : []
+    ...lineSpacing ? [`line-height: ${lineSpacing}`] : [],
+    ...spaceAfter ? [`margin-bottom: ${0.7 + spaceAfter}em`] : []
   ];
   return rules.length ? ` style="${rules.join("; ")}"` : "";
 }
@@ -39680,7 +39905,8 @@ function nodesHtml(nodes, flags, cuts) {
         out.push(paragraph.list === "bullet" ? "<ul>" : "<ol>");
         openList = paragraph.list;
       }
-      const style2 = paragraph.align ? ` text-align: ${paragraph.align};` : "";
+      const align = alignmentOf$1(paragraph.align);
+      const style2 = align ? ` text-align: ${align};` : "";
       const nested = children.length > 0 ? `
 ${nodesHtml(children, flags, cuts)}
 ` : "";
@@ -39694,14 +39920,15 @@ ${nodesHtml(children, flags, cuts)}
       out.push(nested ? html.replace(/<\/li>$/, `${nested}</li>`) : html);
     } else {
       closeList();
-      const level = paragraph.level ?? 0;
+      const level = Math.max(0, Math.min(8, Math.floor(numberOf(paragraph.level) ?? 0)));
+      const align = alignmentOf$1(paragraph.align);
       const rules = [
-        ...paragraph.align ? [`text-align: ${paragraph.align}`] : [],
+        ...align ? [`text-align: ${align}`] : [],
         ...level > 0 ? [`margin-left: ${level * 1.5}em`] : []
       ];
       const hasWords2 = spans.some((span) => span.text.trim() !== "");
       if (!hasWords2) continue;
-      const cls = paragraph.style ? ` class="${paragraph.style}"` : "";
+      const cls = isParagraphStyle(paragraph.style) ? ` class="${paragraph.style}"` : "";
       out.push(
         cutHtml(
           spans,
@@ -40192,7 +40419,7 @@ function renderHandoutHtml(sermon, options, page) {
       const num2 = pointCount > 1 ? `<span class="n">${pointNums[pointNumber - 1]}.</span>` : "";
       const key2 = pointsAs === "key" ? keyLine(block) : null;
       const line = key2 ? `<p class="key">${key2.spans.map((span) => spanHtml(span, flags)).join("")}</p>` : "";
-      return `<section class="block point${block.level ? ` point--${block.level}` : ""}"${alignAttr(block)}>
+      return `<section class="block point${pointLevel(block) ? ` point--${pointLevel(block)}` : ""}"${alignAttr(block)}>
   <h2>${num2}${escapeHtml(heading?.trim() || t2(UNTITLED_POINT))}</h2>
   ${line}
   ${ruled ? rules(options.largePrint ? 2 : 3) : ""}
@@ -40200,7 +40427,7 @@ function renderHandoutHtml(sermon, options, page) {
     }
     if (block.type === "point") pointNumber += 1;
     const num = block.type === "point" && pointCount > 1 ? `<span class="n">${pointNums[pointNumber - 1]}.</span>` : "";
-    return `<section class="block${block.type === "point" && block.level ? ` point--${block.level}` : ""}"${alignAttr(block)}>
+    return `<section class="block${pointLevel(block) ? ` point--${pointLevel(block)}` : ""}"${alignAttr(block)}>
   ${heading ? `<h2>${num}${headingHtml(block, flags)}</h2>` : ""}
   ${bodyHtml(block, flags)}
 </section>`;
@@ -40475,26 +40702,6 @@ function paperGeometry(paper, margin, orientation = "portrait") {
     textHeight: size2.height - 2 * m2
   };
 }
-const HIGHLIGHTS = ["yellow", "green", "blue", "pink"];
-const INK_COLORS = ["red", "blue", "green", "gray"];
-function isHighlight(value) {
-  return typeof value === "string" && HIGHLIGHTS.includes(value);
-}
-function isInkColor(value) {
-  return typeof value === "string" && INK_COLORS.includes(value);
-}
-const HIGHLIGHT_INFO = {
-  yellow: { label: msg("Yellow"), print: "#fde68a" },
-  green: { label: msg("Green"), print: "#bbf7d0" },
-  blue: { label: msg("Blue"), print: "#bfdbfe" },
-  pink: { label: msg("Pink"), print: "#fbcfe8" }
-};
-const INK_INFO = {
-  red: { label: msg("Red"), print: "#b91c1c" },
-  blue: { label: msg("Blue"), print: "#1d4ed8" },
-  green: { label: msg("Green"), print: "#15803d" },
-  gray: { label: msg("Grey"), print: "#6b7280" }
-};
 const MARK_STYLES = [
   ...HIGHLIGHTS.map((name) => `  .hl-${name} { background: ${HIGHLIGHT_INFO[name].print}; }`),
   ...INK_COLORS.map((name) => `  .ink-${name} { color: ${INK_INFO[name].print}; }`)
@@ -40565,7 +40772,7 @@ ${groupListBlocks(blocks).map((group) => {
     const inner = own ? new Map([...own].map(([index2, offsets]) => [index2, index2 === 0 ? offsets.filter((o2) => o2 > 0) : offsets])) : void 0;
     return `${start}${block.type === "note" ? " note" : ""}" data-id="${escapeHtml(block.id)}"${alignAttr(block)}>
   ${block.type === "note" ? `<div class="kind">${t2("Private note")}</div>` : ""}
-  ${heading ? `<h2${block.type === "point" && block.level ? ` data-level="${block.level}"` : ""}${headingAlignAttr(block)}>${headingHtml(block, flags)}</h2>` : ""}
+  ${heading ? `<h2${pointLevel(block) ? ` data-level="${pointLevel(block)}"` : ""}${headingAlignAttr(block)}>${headingHtml(block, flags)}</h2>` : ""}
   ${bodyHtml(block, flags, inner)}
 </section>`;
   }).join("\n")}`;
@@ -45212,8 +45419,8 @@ class Fitter {
     this.frontier.push({ type, match: type.contentMatch });
   }
   closeFrontierNode() {
-    let open = this.frontier.pop();
-    let add = open.match.fillBefore(Fragment.empty, true);
+    let open2 = this.frontier.pop();
+    let add = open2.match.fillBefore(Fragment.empty, true);
     if (add.childCount)
       this.placed = addToFragment(this.placed, this.frontier.length, add);
   }
@@ -45246,8 +45453,8 @@ function closeNodeStart(node, openStart, openEnd) {
   }
   return node.copy(frag);
 }
-function contentAfterFits($to, depth, type, match, open) {
-  let node = $to.node(depth), index2 = open ? $to.indexAfter(depth) : $to.index(depth);
+function contentAfterFits($to, depth, type, match, open2) {
+  let node = $to.node(depth), index2 = open2 ? $to.indexAfter(depth) : $to.index(depth);
   if (index2 == node.childCount && !type.compatibleContent(node.type))
     return null;
   let fit = match.fillBefore(node.content, true, index2);
@@ -46680,6 +46887,13 @@ class PluginKey {
   getState(state) {
     return state[this.key];
   }
+}
+const SELECT_ALL_EVENT = "sermondesk:select-all";
+function selectAllHere() {
+  const active = document.activeElement;
+  const inPage = active instanceof Element && active.closest(".bn-editor") !== null && active.closest("input, textarea") === null;
+  if (inPage) window.dispatchEvent(new Event(SELECT_ALL_EVENT));
+  else void window.api.edit("selectAll");
 }
 const ALL_SHOWN = { keyLine: true, passages: true, stories: true, applications: true, questions: true };
 const OutlineContext = reactExports$1.createContext({ on: false, open: /* @__PURE__ */ new Set(), toggle: () => {
@@ -72778,7 +72992,7 @@ function useFloating$1(options) {
     } = {},
     transform = true,
     whileElementsMounted,
-    open
+    open: open2
   } = options;
   const [data, setData] = reactExports$1.useState({
     x: 0,
@@ -72814,7 +73028,7 @@ function useFloating$1(options) {
   const hasWhileElementsMounted = whileElementsMounted != null;
   const whileElementsMountedRef = useLatestRef(whileElementsMounted);
   const platformRef = useLatestRef(platform2);
-  const openRef = useLatestRef(open);
+  const openRef = useLatestRef(open2);
   const update = reactExports$1.useCallback(() => {
     if (!referenceRef.current || !floatingRef.current) {
       return;
@@ -72845,14 +73059,14 @@ function useFloating$1(options) {
     });
   }, [latestMiddleware, placement, strategy, platformRef, openRef]);
   index(() => {
-    if (open === false && dataRef.current.isPositioned) {
+    if (open2 === false && dataRef.current.isPositioned) {
       dataRef.current.isPositioned = false;
       setData((data2) => ({
         ...data2,
         isPositioned: false
       }));
     }
-  }, [open]);
+  }, [open2]);
   const isMountedRef = reactExports$1.useRef(false);
   index(() => {
     isMountedRef.current = true;
@@ -73144,7 +73358,7 @@ function useHover$1(context, props) {
     props = {};
   }
   const {
-    open,
+    open: open2,
     onOpenChange,
     dataRef,
     events,
@@ -73162,7 +73376,7 @@ function useHover$1(context, props) {
   const parentId = useFloatingParentNodeId();
   const handleCloseRef = useLatestRef$1(handleClose);
   const delayRef = useLatestRef$1(delay);
-  const openRef = useLatestRef$1(open);
+  const openRef = useLatestRef$1(open2);
   const restMsRef = useLatestRef$1(restMs);
   const pointerTypeRef = reactExports$1.useRef();
   const timeoutRef = reactExports$1.useRef(-1);
@@ -73182,9 +73396,9 @@ function useHover$1(context, props) {
     if (!enabled) return;
     function onOpenChange2(_ref) {
       let {
-        open: open2
+        open: open22
       } = _ref;
-      if (!open2) {
+      if (!open22) {
         clearTimeoutIfSet(timeoutRef);
         clearTimeoutIfSet(restTimeoutRef);
         blockMouseMoveRef.current = true;
@@ -73199,7 +73413,7 @@ function useHover$1(context, props) {
   reactExports$1.useEffect(() => {
     if (!enabled) return;
     if (!handleCloseRef.current) return;
-    if (!open) return;
+    if (!open2) return;
     function onLeave(event) {
       if (isHoverOpen()) {
         onOpenChange(false, event, "hover");
@@ -73210,7 +73424,7 @@ function useHover$1(context, props) {
     return () => {
       html.removeEventListener("mouseleave", onLeave);
     };
-  }, [elements.floating, open, onOpenChange, enabled, handleCloseRef, isHoverOpen]);
+  }, [elements.floating, open2, onOpenChange, enabled, handleCloseRef, isHoverOpen]);
   const closeWithDelay = reactExports$1.useCallback(function(event, runElseBranch, reason) {
     if (runElseBranch === void 0) {
       runElseBranch = true;
@@ -73257,7 +73471,7 @@ function useHover$1(context, props) {
             onOpenChange(true, event, "hover");
           }
         }, openDelay);
-      } else if (!open) {
+      } else if (!open2) {
         onOpenChange(true, event, "hover");
       }
     }
@@ -73271,7 +73485,7 @@ function useHover$1(context, props) {
       clearTimeoutIfSet(restTimeoutRef);
       restTimeoutPendingRef.current = false;
       if (handleCloseRef.current && dataRef.current.floatingContext) {
-        if (!open) {
+        if (!open2) {
           clearTimeoutIfSet(timeoutRef);
         }
         handlerRef.current = handleCloseRef.current({
@@ -73327,7 +73541,7 @@ function useHover$1(context, props) {
     if (isElement$1(elements.domReference)) {
       const reference2 = elements.domReference;
       const floating = elements.floating;
-      if (open) {
+      if (open2) {
         reference2.addEventListener("mouseleave", onScrollMouseLeave);
       }
       if (move) {
@@ -73343,7 +73557,7 @@ function useHover$1(context, props) {
         floating.addEventListener("mouseleave", onFloatingMouseLeave);
       }
       return () => {
-        if (open) {
+        if (open2) {
           reference2.removeEventListener("mouseleave", onScrollMouseLeave);
         }
         if (move) {
@@ -73358,11 +73572,11 @@ function useHover$1(context, props) {
         }
       };
     }
-  }, [elements, enabled, context, mouseOnly, move, closeWithDelay, cleanupMouseMoveHandler, clearPointerEvents, onOpenChange, open, openRef, tree, delayRef, handleCloseRef, dataRef, isClickLikeOpenEvent, restMsRef]);
+  }, [elements, enabled, context, mouseOnly, move, closeWithDelay, cleanupMouseMoveHandler, clearPointerEvents, onOpenChange, open2, openRef, tree, delayRef, handleCloseRef, dataRef, isClickLikeOpenEvent, restMsRef]);
   index$1(() => {
     var _handleCloseRef$curre;
     if (!enabled) return;
-    if (open && (_handleCloseRef$curre = handleCloseRef.current) != null && (_handleCloseRef$curre = _handleCloseRef$curre.__options) != null && _handleCloseRef$curre.blockPointerEvents && isHoverOpen()) {
+    if (open2 && (_handleCloseRef$curre = handleCloseRef.current) != null && (_handleCloseRef$curre = _handleCloseRef$curre.__options) != null && _handleCloseRef$curre.blockPointerEvents && isHoverOpen()) {
       performedPointerEventsMutationRef.current = true;
       const floatingEl = elements.floating;
       if (isElement$1(elements.domReference) && floatingEl) {
@@ -73384,15 +73598,15 @@ function useHover$1(context, props) {
         };
       }
     }
-  }, [enabled, open, parentId, elements, tree, handleCloseRef, isHoverOpen]);
+  }, [enabled, open2, parentId, elements, tree, handleCloseRef, isHoverOpen]);
   index$1(() => {
-    if (!open) {
+    if (!open2) {
       pointerTypeRef.current = void 0;
       restTimeoutPendingRef.current = false;
       cleanupMouseMoveHandler();
       clearPointerEvents();
     }
-  }, [open, cleanupMouseMoveHandler, clearPointerEvents]);
+  }, [open2, cleanupMouseMoveHandler, clearPointerEvents]);
   reactExports$1.useEffect(() => {
     return () => {
       cleanupMouseMoveHandler();
@@ -73420,7 +73634,7 @@ function useHover$1(context, props) {
         if (mouseOnly && !isMouseLikePointerType(pointerTypeRef.current)) {
           return;
         }
-        if (open || getRestMs(restMsRef.current) === 0) {
+        if (open2 || getRestMs(restMsRef.current) === 0) {
           return;
         }
         if (restTimeoutPendingRef.current && event.movementX ** 2 + event.movementY ** 2 < 2) {
@@ -73435,7 +73649,7 @@ function useHover$1(context, props) {
         }
       }
     };
-  }, [mouseOnly, onOpenChange, open, openRef, restMsRef]);
+  }, [mouseOnly, onOpenChange, open2, openRef, restMsRef]);
   return reactExports$1.useMemo(() => enabled ? {
     reference
   } : {}, [enabled, reference]);
@@ -73506,7 +73720,7 @@ function useDelayGroup(context, options) {
     options = {};
   }
   const {
-    open,
+    open: open2,
     onOpenChange,
     floatingId
   } = context;
@@ -73546,7 +73760,7 @@ function useDelayGroup(context, options) {
     }
     if (!enabled) return;
     if (!currentId) return;
-    if (!open && currentId === id2) {
+    if (!open2 && currentId === id2) {
       if (timeoutMs) {
         const timeout = window.setTimeout(unset, timeoutMs);
         return () => {
@@ -73555,12 +73769,12 @@ function useDelayGroup(context, options) {
       }
       unset();
     }
-  }, [enabled, open, setState, currentId, id2, onOpenChange, initialDelay, timeoutMs]);
+  }, [enabled, open2, setState, currentId, id2, onOpenChange, initialDelay, timeoutMs]);
   index$1(() => {
     if (!enabled) return;
-    if (setCurrentId === NOOP || !open) return;
+    if (setCurrentId === NOOP || !open2) return;
     setCurrentId(id2);
-  }, [enabled, open, setCurrentId, id2]);
+  }, [enabled, open2, setCurrentId, id2]);
   return groupContext;
 }
 let rafId = 0;
@@ -73844,7 +74058,7 @@ function FloatingPortal(props) {
   const beforeInsideRef = reactExports$1.useRef(null);
   const afterInsideRef = reactExports$1.useRef(null);
   const modal = focusManagerState == null ? void 0 : focusManagerState.modal;
-  const open = focusManagerState == null ? void 0 : focusManagerState.open;
+  const open2 = focusManagerState == null ? void 0 : focusManagerState.open;
   const shouldRenderGuards = (
     // The FocusManager and therefore floating element are currently open/
     // rendered.
@@ -73872,9 +74086,9 @@ function FloatingPortal(props) {
   }, [portalNode, preserveTabOrder, modal]);
   reactExports$1.useEffect(() => {
     if (!portalNode) return;
-    if (open) return;
+    if (open2) return;
     enableFocusInside(portalNode);
-  }, [open, portalNode]);
+  }, [open2, portalNode]);
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(PortalContext.Provider, {
     value: reactExports$1.useMemo(() => ({
       preserveTabOrder,
@@ -74006,7 +74220,7 @@ function FloatingFocusManager(props) {
     getInsideElements: _getInsideElements = () => []
   } = props;
   const {
-    open,
+    open: open2,
     onOpenChange,
     events,
     dataRef,
@@ -74203,13 +74417,13 @@ function FloatingFocusManager(props) {
       const initialFocusValue = initialFocusRef.current;
       const elToFocus = (typeof initialFocusValue === "number" ? focusableElements[initialFocusValue] : initialFocusValue.current) || floatingFocusElement;
       const focusAlreadyInsideFloatingEl = contains$1(floatingFocusElement, previouslyFocusedElement);
-      if (!ignoreInitialFocus && !focusAlreadyInsideFloatingEl && open) {
+      if (!ignoreInitialFocus && !focusAlreadyInsideFloatingEl && open2) {
         enqueueFocus(elToFocus, {
           preventScroll: elToFocus === floatingFocusElement
         });
       }
     });
-  }, [disabled, open, floatingFocusElement, ignoreInitialFocus, getTabbableElements, initialFocusRef]);
+  }, [disabled, open2, floatingFocusElement, ignoreInitialFocus, getTabbableElements, initialFocusRef]);
   index$1(() => {
     if (disabled || !floatingFocusElement) return;
     const doc2 = getDocument$1(floatingFocusElement);
@@ -74298,14 +74512,14 @@ function FloatingFocusManager(props) {
     portalContext.setFocusManagerState({
       modal,
       closeOnFocusOut,
-      open,
+      open: open2,
       onOpenChange,
       domReference
     });
     return () => {
       portalContext.setFocusManagerState(null);
     };
-  }, [disabled, portalContext, modal, open, onOpenChange, closeOnFocusOut, domReference]);
+  }, [disabled, portalContext, modal, open2, onOpenChange, closeOnFocusOut, domReference]);
   index$1(() => {
     if (disabled) return;
     if (!floatingFocusElement) return;
@@ -74385,7 +74599,7 @@ function useDismiss(context, props) {
     props = {};
   }
   const {
-    open,
+    open: open2,
     onOpenChange,
     elements,
     dataRef
@@ -74416,7 +74630,7 @@ function useDismiss(context, props) {
   const isComposingRef = reactExports$1.useRef(false);
   const closeOnEscapeKeyDown = useEffectEvent((event) => {
     var _dataRef$current$floa;
-    if (!open || !enabled || !escapeKey || event.key !== "Escape") {
+    if (!open2 || !enabled || !escapeKey || event.key !== "Escape") {
       return;
     }
     if (isComposingRef.current) {
@@ -74532,7 +74746,7 @@ function useDismiss(context, props) {
     (_getTarget4 = getTarget$1(event)) == null || _getTarget4.addEventListener(outsidePressEvent, callback);
   });
   reactExports$1.useEffect(() => {
-    if (!open || !enabled) {
+    if (!open2 || !enabled) {
       return;
     }
     dataRef.current.__escapeKeyBubbles = escapeKeyBubbles;
@@ -74593,7 +74807,7 @@ function useDismiss(context, props) {
       });
       window.clearTimeout(compositionTimeout);
     };
-  }, [dataRef, elements, escapeKey, outsidePress, outsidePressEvent, open, onOpenChange, ancestorScroll, enabled, escapeKeyBubbles, outsidePressBubbles, closeOnEscapeKeyDown, escapeKeyCapture, closeOnEscapeKeyDownCapture, closeOnPressOutside, outsidePressCapture, closeOnPressOutsideCapture]);
+  }, [dataRef, elements, escapeKey, outsidePress, outsidePressEvent, open2, onOpenChange, ancestorScroll, enabled, escapeKeyBubbles, outsidePressBubbles, closeOnEscapeKeyDown, escapeKeyCapture, closeOnEscapeKeyDownCapture, closeOnPressOutside, outsidePressCapture, closeOnPressOutsideCapture]);
   reactExports$1.useEffect(() => {
     dataRef.current.insideReactTree = false;
   }, [dataRef, outsidePress, outsidePressEvent]);
@@ -74633,7 +74847,7 @@ function useDismiss(context, props) {
 }
 function useFloatingRootContext(options) {
   const {
-    open = false,
+    open: open2 = false,
     onOpenChange: onOpenChangeProp,
     elements: elementsProp
   } = options;
@@ -74642,15 +74856,15 @@ function useFloatingRootContext(options) {
   const [events] = reactExports$1.useState(() => createEventEmitter());
   const nested = useFloatingParentNodeId() != null;
   const [positionReference, setPositionReference] = reactExports$1.useState(elementsProp.reference);
-  const onOpenChange = useEffectEvent((open2, event, reason) => {
-    dataRef.current.openEvent = open2 ? event : void 0;
+  const onOpenChange = useEffectEvent((open22, event, reason) => {
+    dataRef.current.openEvent = open22 ? event : void 0;
     events.emit("openchange", {
-      open: open2,
+      open: open22,
       event,
       reason,
       nested
     });
-    onOpenChangeProp == null || onOpenChangeProp(open2, event, reason);
+    onOpenChangeProp == null || onOpenChangeProp(open22, event, reason);
   });
   const refs = reactExports$1.useMemo(() => ({
     setPositionReference
@@ -74662,13 +74876,13 @@ function useFloatingRootContext(options) {
   }), [positionReference, elementsProp.reference, elementsProp.floating]);
   return reactExports$1.useMemo(() => ({
     dataRef,
-    open,
+    open: open2,
     onOpenChange,
     elements,
     events,
     floatingId,
     refs
-  }), [open, onOpenChange, elements, events, floatingId, refs]);
+  }), [open2, onOpenChange, elements, events, floatingId, refs]);
 }
 function useFloating(_temp) {
   var _elementsOption$refer, _elementsOption$float;
@@ -74768,7 +74982,7 @@ function useFocus(context, props) {
     props = {};
   }
   const {
-    open,
+    open: open2,
     onOpenChange,
     events,
     dataRef,
@@ -74785,7 +74999,7 @@ function useFocus(context, props) {
     if (!enabled) return;
     const win = getWindow(elements.domReference);
     function onBlur() {
-      if (!open && isHTMLElement(elements.domReference) && elements.domReference === activeElement(getDocument$1(elements.domReference))) {
+      if (!open2 && isHTMLElement(elements.domReference) && elements.domReference === activeElement(getDocument$1(elements.domReference))) {
         blockFocusRef.current = true;
       }
     }
@@ -74807,7 +75021,7 @@ function useFocus(context, props) {
         win.removeEventListener("pointerdown", onPointerDown, true);
       }
     };
-  }, [elements.domReference, open, enabled]);
+  }, [elements.domReference, open2, enabled]);
   reactExports$1.useEffect(() => {
     if (!enabled) return;
     function onOpenChange2(_ref) {
@@ -74957,7 +75171,7 @@ function useRole(context, props) {
     props = {};
   }
   const {
-    open,
+    open: open2,
     elements,
     floatingId: defaultFloatingId
   } = context;
@@ -74977,13 +75191,13 @@ function useRole(context, props) {
   const reference = reactExports$1.useMemo(() => {
     if (ariaRole === "tooltip" || role === "label") {
       return {
-        ["aria-" + (role === "label" ? "labelledby" : "describedby")]: open ? floatingId : void 0
+        ["aria-" + (role === "label" ? "labelledby" : "describedby")]: open2 ? floatingId : void 0
       };
     }
     return {
-      "aria-expanded": open ? "true" : "false",
+      "aria-expanded": open2 ? "true" : "false",
       "aria-haspopup": ariaRole === "alertdialog" ? "dialog" : ariaRole,
-      "aria-controls": open ? floatingId : void 0,
+      "aria-controls": open2 ? floatingId : void 0,
       ...ariaRole === "listbox" && {
         role: "combobox"
       },
@@ -75000,7 +75214,7 @@ function useRole(context, props) {
         "aria-autocomplete": "list"
       }
     };
-  }, [ariaRole, floatingId, isNested, open, referenceId, role]);
+  }, [ariaRole, floatingId, isNested, open2, referenceId, role]);
   const floating = reactExports$1.useMemo(() => {
     const floatingProps = {
       id: floatingId,
@@ -75049,17 +75263,17 @@ const camelCaseToKebabCase = (str) => str.replace(/[A-Z]+(?![a-z])|[A-Z]/g, ($2,
 function execWithArgsOrReturn(valueOrFn, args) {
   return typeof valueOrFn === "function" ? valueOrFn(args) : valueOrFn;
 }
-function useDelayUnmount(open, durationMs) {
-  const [isMounted, setIsMounted] = reactExports$1.useState(open);
-  if (open && !isMounted) {
+function useDelayUnmount(open2, durationMs) {
+  const [isMounted, setIsMounted] = reactExports$1.useState(open2);
+  if (open2 && !isMounted) {
     setIsMounted(true);
   }
   reactExports$1.useEffect(() => {
-    if (!open && isMounted) {
+    if (!open2 && isMounted) {
       const timeout = setTimeout(() => setIsMounted(false), durationMs);
       return () => clearTimeout(timeout);
     }
-  }, [open, isMounted, durationMs]);
+  }, [open2, isMounted, durationMs]);
   return isMounted;
 }
 function useTransitionStatus(context, props) {
@@ -75067,7 +75281,7 @@ function useTransitionStatus(context, props) {
     props = {};
   }
   const {
-    open,
+    open: open2,
     elements: {
       floating
     }
@@ -75078,13 +75292,13 @@ function useTransitionStatus(context, props) {
   const isNumberDuration = typeof duration === "number";
   const closeDuration = (isNumberDuration ? duration : duration.close) || 0;
   const [status, setStatus] = reactExports$1.useState("unmounted");
-  const isMounted = useDelayUnmount(open, closeDuration);
+  const isMounted = useDelayUnmount(open2, closeDuration);
   if (!isMounted && status === "close") {
     setStatus("unmounted");
   }
   index$1(() => {
     if (!floating) return;
-    if (open) {
+    if (open2) {
       setStatus("initial");
       const frame = requestAnimationFrame(() => {
         reactDomExports.flushSync(() => {
@@ -75096,7 +75310,7 @@ function useTransitionStatus(context, props) {
       };
     }
     setStatus("close");
-  }, [open, floating]);
+  }, [open2, floating]);
   return {
     isMounted,
     status
@@ -83951,7 +84165,7 @@ function getFloatingPosition(dir, position) {
   }
   return position;
 }
-function useDelayedHover({ open, close: close2, openDelay, closeDelay }) {
+function useDelayedHover({ open: open2, close: close2, openDelay, closeDelay }) {
   const openTimeout = reactExports$1.useRef(-1);
   const closeTimeout = reactExports$1.useRef(-1);
   const clearTimeouts = () => {
@@ -83960,8 +84174,8 @@ function useDelayedHover({ open, close: close2, openDelay, closeDelay }) {
   };
   const openDropdown = () => {
     clearTimeouts();
-    if (openDelay === 0 || openDelay === void 0) open();
-    else openTimeout.current = window.setTimeout(open, openDelay);
+    if (openDelay === 0 || openDelay === void 0) open2();
+    else openTimeout.current = window.setTimeout(open2, openDelay);
   };
   const closeDropdown = () => {
     clearTimeouts();
@@ -84441,7 +84655,7 @@ function getTransitionProps(transitionProps, componentTransition) {
   };
 }
 const [PopoverContextProvider, usePopoverContext] = createSafeContext("Popover component was not found in the tree");
-function useContextMenuHandlers({ childProps, disabled, opened, longPressDelay = 500, setReference, open }) {
+function useContextMenuHandlers({ childProps, disabled, opened, longPressDelay = 500, setReference, open: open2 }) {
   const touchActiveRef = reactExports$1.useRef(false);
   const gestureHandledRef = reactExports$1.useRef(false);
   const touchTargetRef = reactExports$1.useRef(null);
@@ -84462,7 +84676,7 @@ function useContextMenuHandlers({ childProps, disabled, opened, longPressDelay =
       }),
       contextElement
     });
-    open();
+    open2();
   };
   const onMouseDown = createEventHandler(childProps.onMouseDown, (event) => {
     if (disabled) return;
@@ -87917,15 +88131,15 @@ const Menu = factory((_props) => {
     setOpenedViaClick(false);
     _opened && onClose?.();
   };
-  const open = () => {
+  const open2 = () => {
     setOpened(true);
     !_opened && onOpen?.();
   };
   const toggleDropdown = () => {
-    _opened ? close2() : open();
+    _opened ? close2() : open2();
   };
   const { openDropdown, closeDropdown } = useDelayedHover({
-    open,
+    open: open2,
     close: close2,
     closeDelay,
     openDelay
@@ -87970,7 +88184,7 @@ const Menu = factory((_props) => {
       setOpenedViaClick,
       closeOnItemClick,
       closeDropdown: trigger === "click" ? close2 : closeDropdown,
-      openDropdown: trigger === "click" ? open : openDropdown,
+      openDropdown: trigger === "click" ? open2 : openDropdown,
       closeDropdownImmediately: close2,
       loop,
       trigger,
@@ -91105,6 +91319,7 @@ const sizeStyle = Et$3(
     }
   }
 );
+const { code: _code, ...withoutCode } = ci$2;
 const schema = fi$2.create({
   blockSpecs: {
     paragraph: paragraphSpec,
@@ -91128,7 +91343,10 @@ const schema = fi$2.create({
     footnote: footnoteInline
   },
   styleSpecs: {
-    ...ci$2,
+    // BlockNote's own styles but its inline code: the sermon file has no
+    // such mark, so text set as code (Cmd+E) looked right and came back
+    // plain at the next opening. Without the style, the key does nothing.
+    ...withoutCode,
     size: sizeStyle,
     script: scriptStyle,
     key: keyStyle
@@ -91471,6 +91689,7 @@ function blocksToEditor(source) {
         content: {
           type: "tableContent",
           ...block.header ? { headerRows: 1 } : {},
+          ...Array.isArray(block.widths) ? { columnWidths: block.widths.map((width) => typeof width === "number" && width > 0 ? width : void 0) } : {},
           rows: block.rows.map((row) => ({
             cells: row.map((cell) => ({
               type: "tableCell",
@@ -91578,6 +91797,7 @@ function fromEditorBlocks(blocks) {
     if (block.type === "table") {
       const table = block.content;
       const rows = (table?.rows ?? []).map((row) => (row.cells ?? []).map(cellFromBlockNote));
+      const widths = (table?.columnWidths ?? []).map((width) => typeof width === "number" && width > 0 ? Math.round(width) : null);
       if (!rows.some((row) => row.some((cell) => cell.text.trim()))) continue;
       const pageBreak2 = block.props?.["pageBreak"] === true ? { pageBreakBefore: true } : {};
       result.push({
@@ -91585,6 +91805,7 @@ function fromEditorBlocks(blocks) {
         type: "table",
         rows,
         ...(table?.headerRows ?? 0) > 0 ? { header: true } : {},
+        ...widths.some((width) => width !== null) ? { widths } : {},
         content: tableText(rows),
         ...pageBreak2
       });
@@ -91646,12 +91867,13 @@ function fromEditorBlocks(blocks) {
     const style2 = typed ? bodyFirst?.style : block.props?.["style"];
     const margin = typed ? bodyFirst?.margin : marginOf(block.props);
     const headingAlign = typed ? readAlignment(block.props?.["align"]) ?? (align ? "left" : void 0) : void 0;
+    const ownBlankLine = /\n\n/.test(first2);
     const base2 = {
       id: id2,
       content,
       // Only pay for the rich fields when there is something to preserve.
-      ...hasEmphasis(spans) ? { inline: spans } : {},
-      ...rest.length > 0 ? { paragraphs: rest } : {},
+      ...hasEmphasis(spans) ? { inline: spans } : ownBlankLine ? { inline: spans.length > 0 ? spans : [{ text: first2 }] } : {},
+      ...rest.length > 0 || ownBlankLine ? { paragraphs: rest } : {},
       // Centre, right, and justify are worth writing; left is the default.
       ...align ? { align } : {},
       // Body is the absence of a style.
@@ -92960,10 +93182,10 @@ function useContextMenu({ editor, writable, canMove, moveBlock, removeLink: take
   const close2 = reactExports$1.useCallback(() => setMenu(null), []);
   const retypeFromMenu = reactExports$1.useCallback(
     (next) => {
-      const open = menu;
+      const open2 = menu;
       setMenu(null);
-      if (!open?.id) return;
-      const block = editor.getBlock(open.id);
+      if (!open2?.id) return;
+      const block = editor.getBlock(open2.id);
       if (!block || block.type === next) return;
       retype(editor, block, next);
       report();
@@ -92971,20 +93193,20 @@ function useContextMenu({ editor, writable, canMove, moveBlock, removeLink: take
     [menu, editor, report]
   );
   const togglePageBreak = reactExports$1.useCallback(() => {
-    const open = menu;
+    const open2 = menu;
     setMenu(null);
-    if (!open?.id || open.pageBreak === null) return;
-    const block = editor.getBlock(open.id);
+    if (!open2?.id || open2.pageBreak === null) return;
+    const block = editor.getBlock(open2.id);
     if (!block) return;
-    editor.updateBlock(block, { props: { pageBreak: !open.pageBreak } });
+    editor.updateBlock(block, { props: { pageBreak: !open2.pageBreak } });
     report();
   }, [menu, editor, report]);
   const move = reactExports$1.useCallback(
     (direction) => {
-      const open = menu;
+      const open2 = menu;
       setMenu(null);
-      if (!open?.id) return;
-      moveBlock(open.id, direction);
+      if (!open2?.id) return;
+      moveBlock(open2.id, direction);
     },
     [menu, moveBlock]
   );
@@ -92998,7 +93220,8 @@ function useContextMenu({ editor, writable, canMove, moveBlock, removeLink: take
   }, []);
   const edit = reactExports$1.useCallback((command2) => {
     setMenu(null);
-    void window.api.edit(command2);
+    if (command2 === "selectAll") selectAllHere();
+    else void window.api.edit(command2);
   }, []);
   const openLink = reactExports$1.useCallback(() => {
     const href = menu?.link;
@@ -93015,15 +93238,15 @@ function useContextMenu({ editor, writable, canMove, moveBlock, removeLink: take
     takeLinkOff();
   }, [takeLinkOff]);
   const replacePicture = reactExports$1.useCallback(() => {
-    const open = menu;
+    const open2 = menu;
     setMenu(null);
-    if (open?.id) void choosePicture(open.id);
+    if (open2?.id) void choosePicture(open2.id);
   }, [menu, choosePicture]);
   const removePicture = reactExports$1.useCallback(() => {
-    const open = menu;
+    const open2 = menu;
     setMenu(null);
-    if (!open?.id) return;
-    const block = editor.getBlock(open.id);
+    if (!open2?.id) return;
+    const block = editor.getBlock(open2.id);
     if (!block) return;
     editor.removeBlocks([block]);
     report();
@@ -93036,6 +93259,13 @@ function useContextMenu({ editor, writable, canMove, moveBlock, removeLink: take
     () => ({ menu, close: close2, anchorRef, retype: retypeFromMenu, togglePageBreak, move, replaceWord, learnWord, edit, openLink, copyLink, removeLink, replacePicture, removePicture, editFootnote }),
     [menu, close2, retypeFromMenu, togglePageBreak, move, replaceWord, learnWord, edit, openLink, copyLink, removeLink, replacePicture, removePicture, editFootnote]
   );
+}
+function onPage(event) {
+  if (document.querySelector(".podium")) return false;
+  const target = event.target;
+  if (!(target instanceof Element)) return false;
+  if (target.closest("input, textarea, select")) return false;
+  return target.closest(".bn-editor") !== null;
 }
 const VERSION_NAMES = {
   "english standard version": "ESV",
@@ -93645,7 +93875,8 @@ function usePaste({ editor, writable, report, insertImageFiles, keepLineAfterTab
   reactExports$1.useEffect(() => {
     const onPaste = (event) => {
       if (!writable) return;
-      if (event.target instanceof Element && event.target.closest("input, textarea")) return;
+      if (!onPage(event)) return;
+      if (event.clipboardData?.types.includes("blocknote/html")) return;
       const pictures = Array.from(event.clipboardData?.files ?? []).filter((file) => file.type.startsWith("image/"));
       if (pictures.length > 0) {
         event.preventDefault();
@@ -93707,7 +93938,7 @@ function usePaste({ editor, writable, report, insertImageFiles, keepLineAfterTab
       report();
     };
     const onDrop = (event) => {
-      if (!writable) return;
+      if (!writable || !inColumn(event)) return;
       const pictures = Array.from(event.dataTransfer?.files ?? []).filter((file) => file.type.startsWith("image/"));
       if (pictures.length === 0) return;
       event.preventDefault();
@@ -93715,8 +93946,9 @@ function usePaste({ editor, writable, report, insertImageFiles, keepLineAfterTab
       void insertImageFiles(pictures);
     };
     const onDragOver = (event) => {
-      if (writable && Array.from(event.dataTransfer?.items ?? []).some((item) => item.kind === "file")) event.preventDefault();
+      if (writable && inColumn(event) && Array.from(event.dataTransfer?.items ?? []).some((item) => item.kind === "file")) event.preventDefault();
     };
+    const inColumn = (event) => !document.querySelector(".podium") && event.target instanceof Element && event.target.closest(".cell--main") !== null;
     window.addEventListener("paste", onPaste, true);
     window.addEventListener("drop", onDrop, true);
     window.addEventListener("dragover", onDragOver, true);
@@ -93922,7 +94154,7 @@ function useHeadingKeys({ editor, writable, report, folded }) {
       if (event.key !== "Enter" && event.key !== "Backspace" && event.key !== "Delete" && !["ArrowUp", "ArrowDown", "ArrowLeft", "ArrowRight"].includes(event.key)) return;
       if (event.key === "Enter" && event.shiftKey) return;
       if (document.querySelector(".slash-menu")) return;
-      if (event.target instanceof Element && event.target.closest("input, textarea")) return;
+      if (!onPage(event)) return;
       const at2 = caret();
       if (!at2) return;
       let handled = false;
@@ -93942,7 +94174,7 @@ function useReferenceTab({ editor, writable, report }) {
   reactExports$1.useEffect(() => {
     const onKeyDown = (event) => {
       if (event.key !== "Tab" || event.shiftKey || event.ctrlKey || event.metaKey || event.altKey) return;
-      if (event.target instanceof Element && event.target.closest("input, textarea")) return;
+      if (!onPage(event)) return;
       let block;
       try {
         block = editor.getTextCursorPosition().block;
@@ -93975,7 +94207,7 @@ function readTypedLink(typed) {
 }
 function useLinks({ editor, writable, report }) {
   const t2 = useT();
-  const [open, setOpen] = reactExports$1.useState(null);
+  const [open2, setOpen] = reactExports$1.useState(null);
   const linkUnderCaret = reactExports$1.useCallback(() => {
     try {
       return editor.getSelectedLinkUrl() ?? null;
@@ -94013,7 +94245,7 @@ function useLinks({ editor, writable, report }) {
     },
     [editor, writable, report, linkUnderCaret, t2]
   );
-  return { open, openCard, close: close2, setLink };
+  return { open: open2, openCard, close: close2, setLink };
 }
 function useCaretBlock({ editor, stageRef }) {
   const [block, setBlock] = reactExports$1.useState(null);
@@ -94244,6 +94476,7 @@ function useEditorShortcuts({
     const onKeyDown = (event) => {
       if (hidden2) return;
       if (!(event.ctrlKey || event.metaKey)) return;
+      if (document.querySelector(".podium")) return;
       const target = event.target;
       if (target instanceof Element && target !== document.body && !target.closest(".cell--main, .cell--insp-body")) return;
       const pressed = letterOf(event);
@@ -94809,7 +95042,7 @@ function numberAt(editor, pos) {
 }
 function useFootnotes({ editor, writable, report }) {
   const t2 = useT();
-  const [open, setOpen] = reactExports$1.useState(null);
+  const [open2, setOpen] = reactExports$1.useState(null);
   const openAt = reactExports$1.useCallback(
     (pos) => {
       const view = editor.prosemirrorView;
@@ -94851,33 +95084,33 @@ function useFootnotes({ editor, writable, report }) {
   );
   const setNote = reactExports$1.useCallback(
     (note) => {
-      if (!open) return;
+      if (!open2) return;
       const view = editor.prosemirrorView;
-      const node = view.state.doc.nodeAt(open.pos);
+      const node = view.state.doc.nodeAt(open2.pos);
       if (!node || node.type.name !== "footnote") {
         setOpen(null);
         return;
       }
-      view.dispatch(view.state.tr.setNodeMarkup(open.pos, void 0, { ...node.attrs, note }));
-      setOpen({ ...open, note });
+      view.dispatch(view.state.tr.setNodeMarkup(open2.pos, void 0, { ...node.attrs, note }));
+      setOpen({ ...open2, note });
       report();
     },
-    [editor, open, report]
+    [editor, open2, report]
   );
   const remove = reactExports$1.useCallback(() => {
-    if (!open) return;
+    if (!open2) return;
     const view = editor.prosemirrorView;
-    const node = view.state.doc.nodeAt(open.pos);
+    const node = view.state.doc.nodeAt(open2.pos);
     if (node && node.type.name === "footnote") {
-      view.dispatch(view.state.tr.delete(open.pos, open.pos + node.nodeSize));
+      view.dispatch(view.state.tr.delete(open2.pos, open2.pos + node.nodeSize));
       report();
     }
     setOpen(null);
     editor.focus();
-  }, [editor, open, report]);
+  }, [editor, open2, report]);
   const close2 = reactExports$1.useCallback(() => setOpen(null), []);
   reactExports$1.useEffect(() => () => setOpen(null), [editor]);
-  return { open, insertFootnote, onPageClick, setNote, remove, close: close2 };
+  return { open: open2, insertFootnote, onPageClick, setNote, remove, close: close2 };
 }
 function FootnoteCard({ anchor, number, heading, placeholder, note, onChange, onDelete, onClose }) {
   const t2 = useT();
@@ -94951,7 +95184,7 @@ function useMarginNotes({ editor, writable, report, stageRef }) {
   const t2 = useT();
   const [placed, setPlaced] = reactExports$1.useState([]);
   const [focusId, setFocusId] = reactExports$1.useState(null);
-  const [open, setOpen] = reactExports$1.useState(null);
+  const [open2, setOpen] = reactExports$1.useState(null);
   const frame = reactExports$1.useRef(null);
   const place = reactExports$1.useCallback(() => {
     if (frame.current !== null) return;
@@ -95036,12 +95269,12 @@ function useMarginNotes({ editor, writable, report, stageRef }) {
     place();
   }, [editor, writable, report, place, t2]);
   reactExports$1.useEffect(() => {
-    if (!open) return;
-    const note = placed.find((n2) => n2.id === open.id);
-    if (note && note.text !== open.text) setOpen({ ...open, text: note.text });
+    if (!open2) return;
+    const note = placed.find((n2) => n2.id === open2.id);
+    if (note && note.text !== open2.text) setOpen({ ...open2, text: note.text });
     if (!note) setOpen(null);
-  }, [placed, open]);
-  return { placed, focusId, addAtCaret, setNote, remove, open, openCard, anchorFor, closeCard, clearFocus, place };
+  }, [placed, open2]);
+  return { placed, focusId, addAtCaret, setNote, remove, open: open2, openCard, anchorFor, closeCard, clearFocus, place };
 }
 const CARD_WIDTH = 200;
 const GAP = 8;
@@ -95194,6 +95427,14 @@ function SermonEditor({
     // not swap its document in place.
     [sermon.id]
   );
+  reactExports$1.useEffect(() => {
+    const onSelectAll = () => {
+      editor.transact((tr2) => tr2.setSelection(new AllSelection(tr2.doc)));
+      editor.focus();
+    };
+    window.addEventListener(SELECT_ALL_EVENT, onSelectAll);
+    return () => window.removeEventListener(SELECT_ALL_EVENT, onSelectAll);
+  }, [editor]);
   const report = reactExports$1.useCallback(() => {
     if (!writable) return;
     onBlocksChange(fromEditorBlocks(editor.document));
@@ -95465,7 +95706,7 @@ function SermonEditor({
       editLink: links.openCard,
       setLink: links.setLink,
       jumpTo: blocks.jumpTo,
-      toggleFind: () => setFindOpen((open) => !open)
+      toggleFind: () => setFindOpen((open2) => !open2)
     };
     onCommands(commands);
     return () => onCommands(null);
@@ -95674,11 +95915,11 @@ function PopoverButton({
   caret = false,
   float = false
 }) {
-  const [open, setOpen] = reactExports$1.useState(false);
+  const [open2, setOpen] = reactExports$1.useState(false);
   const ref = reactExports$1.useRef(null);
   const panelRef = reactExports$1.useRef(null);
   reactExports$1.useEffect(() => {
-    if (!open) return;
+    if (!open2) return;
     const onMouseDown = (event) => {
       const target = event.target;
       if (ref.current && !ref.current.contains(target) && !(panelRef.current?.contains(target) ?? false)) setOpen(false);
@@ -95695,9 +95936,9 @@ function PopoverButton({
       document.removeEventListener("mousedown", onMouseDown, true);
       document.removeEventListener("keydown", onKeyDown, true);
     };
-  }, [open]);
+  }, [open2]);
   reactExports$1.useLayoutEffect(() => {
-    if (!open || !float) return;
+    if (!open2 || !float) return;
     const host = ref.current;
     const panel = panelRef.current;
     if (!host || !panel) return;
@@ -95708,7 +95949,7 @@ function PopoverButton({
     panel.style.left = `${Math.max(8, Math.min(wanted, window.innerWidth - width - 8))}px`;
   });
   reactExports$1.useLayoutEffect(() => {
-    if (!open || !float) return;
+    if (!open2 || !float) return;
     const away = (event) => {
       if (event.type === "scroll" && event.target instanceof Node && (panelRef.current?.contains(event.target) ?? false)) return;
       setOpen(false);
@@ -95719,13 +95960,13 @@ function PopoverButton({
       window.removeEventListener("resize", away);
       document.removeEventListener("scroll", away, true);
     };
-  }, [open, float]);
+  }, [open2, float]);
   const keepFocus = (event) => {
     if (event.target instanceof Element && event.target.closest('input, select, textarea, [contenteditable="true"]')) return;
     event.preventDefault();
   };
   const base2 = buttonClass.split(" ")[0] ?? "tool";
-  const classes = [buttonClass, open || active ? `${base2}--active` : ""].filter(Boolean).join(" ");
+  const classes = [buttonClass, open2 || active ? `${base2}--active` : ""].filter(Boolean).join(" ");
   return /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: ["popover-host", hostClass].filter(Boolean).join(" "), ref, children: [
     /* @__PURE__ */ jsxRuntimeExports.jsxs(
       "button",
@@ -95735,7 +95976,7 @@ function PopoverButton({
         title,
         "aria-label": ariaLabel ?? title,
         "aria-haspopup": "menu",
-        "aria-expanded": open,
+        "aria-expanded": open2,
         disabled,
         onMouseDown: (event) => event.preventDefault(),
         onClick: () => setOpen((value) => !value),
@@ -95745,7 +95986,7 @@ function PopoverButton({
         ]
       }
     ),
-    open && !float && /* @__PURE__ */ jsxRuntimeExports.jsx(
+    open2 && !float && /* @__PURE__ */ jsxRuntimeExports.jsx(
       "div",
       {
         className: ["popover", align === "right" ? "popover--right" : "", panelClass].filter(Boolean).join(" "),
@@ -95754,7 +95995,7 @@ function PopoverButton({
         children: children(() => setOpen(false))
       }
     ),
-    open && float && reactDomExports.createPortal(
+    open2 && float && reactDomExports.createPortal(
       /* @__PURE__ */ jsxRuntimeExports.jsx(
         "div",
         {
@@ -96359,10 +96600,10 @@ function MarkMenu({
   onPick
 }) {
   const t2 = useT();
-  const [open, setOpen] = reactExports$1.useState(false);
+  const [open2, setOpen] = reactExports$1.useState(false);
   const ref = reactExports$1.useRef(null);
   reactExports$1.useEffect(() => {
-    if (!open) return;
+    if (!open2) return;
     const onMouseDown = (event) => {
       if (ref.current && !ref.current.contains(event.target)) setOpen(false);
     };
@@ -96375,7 +96616,7 @@ function MarkMenu({
       document.removeEventListener("mousedown", onMouseDown, true);
       document.removeEventListener("keydown", onKeyDown, true);
     };
-  }, [open]);
+  }, [open2]);
   const pick = (name) => {
     setOpen(false);
     onPick(name);
@@ -96389,14 +96630,14 @@ function MarkMenu({
         title: label,
         "aria-label": label,
         "aria-haspopup": "menu",
-        "aria-expanded": open,
+        "aria-expanded": open2,
         disabled,
         onMouseDown: (event) => event.preventDefault(),
         onClick: () => setOpen((value) => !value),
         children: /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: `mark-menu__glyph mark-menu__glyph--${kind}`, "data-mark": current2 ?? "", children: "A" })
       }
     ),
-    open && /* @__PURE__ */ jsxRuntimeExports.jsxs(
+    open2 && /* @__PURE__ */ jsxRuntimeExports.jsxs(
       "div",
       {
         className: "mark-menu__list",
@@ -96505,10 +96746,10 @@ function Collapsed({
   compact = false,
   children
 }) {
-  const [open, setOpen] = reactExports$1.useState(false);
+  const [open2, setOpen] = reactExports$1.useState(false);
   const ref = reactExports$1.useRef(null);
   reactExports$1.useEffect(() => {
-    if (!open) return;
+    if (!open2) return;
     const onMouseDown = (event) => {
       if (ref.current && !ref.current.contains(event.target)) setOpen(false);
     };
@@ -96521,18 +96762,18 @@ function Collapsed({
       document.removeEventListener("mousedown", onMouseDown, true);
       document.removeEventListener("keydown", onKeyDown, true);
     };
-  }, [open]);
+  }, [open2]);
   return /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "rgroup", ref, children: [
     /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "rgroup__items", children: [
       /* @__PURE__ */ jsxRuntimeExports.jsxs(
         "button",
         {
           type: "button",
-          className: ["tool", "tool--word", "rlarge", open ? "tool--active" : "", compact ? "rlarge--compact" : ""].filter(Boolean).join(" "),
+          className: ["tool", "tool--word", "rlarge", open2 ? "tool--active" : "", compact ? "rlarge--compact" : ""].filter(Boolean).join(" "),
           title: label,
           "aria-label": label,
           "aria-haspopup": "menu",
-          "aria-expanded": open,
+          "aria-expanded": open2,
           onMouseDown: (event) => event.preventDefault(),
           onClick: () => setOpen((value) => !value),
           children: [
@@ -96544,7 +96785,7 @@ function Collapsed({
           ]
         }
       ),
-      open && /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "rpop", role: "menu", onMouseDown: (event) => event.preventDefault(), children })
+      open2 && /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "rpop", role: "menu", onMouseDown: (event) => event.preventDefault(), children })
     ] }),
     /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "rgroup__caption", children: label })
   ] });
@@ -96558,11 +96799,11 @@ function Choice({
   sections
 }) {
   const t2 = useT();
-  const [open, setOpen] = reactExports$1.useState(false);
+  const [open2, setOpen] = reactExports$1.useState(false);
   const ref = reactExports$1.useRef(null);
   const groups = sections ?? [{ options: options ?? [], onPick: onPick ?? (() => void 0) }];
   reactExports$1.useEffect(() => {
-    if (!open) return;
+    if (!open2) return;
     const onMouseDown = (event) => {
       if (ref.current && !ref.current.contains(event.target)) setOpen(false);
     };
@@ -96575,17 +96816,17 @@ function Choice({
       document.removeEventListener("mousedown", onMouseDown, true);
       document.removeEventListener("keydown", onKeyDown, true);
     };
-  }, [open]);
+  }, [open2]);
   return /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "rchoice", ref, children: [
     /* @__PURE__ */ jsxRuntimeExports.jsxs(
       "button",
       {
         type: "button",
-        className: open ? "itb itb--on" : "itb",
+        className: open2 ? "itb itb--on" : "itb",
         title,
         "aria-label": title,
         "aria-haspopup": "menu",
-        "aria-expanded": open,
+        "aria-expanded": open2,
         disabled,
         onMouseDown: (event) => event.preventDefault(),
         onClick: () => setOpen((value) => !value),
@@ -96595,7 +96836,7 @@ function Choice({
         ]
       }
     ),
-    open && /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "rpop rpop--menu", role: "menu", onMouseDown: (event) => event.preventDefault(), children: groups.map((group, index2) => /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "rpop__section", children: [
+    open2 && /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "rpop rpop--menu", role: "menu", onMouseDown: (event) => event.preventDefault(), children: groups.map((group, index2) => /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "rpop__section", children: [
       group.caption && /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "rpop__caption", children: group.caption }),
       group.options.map(([value, text]) => /* @__PURE__ */ jsxRuntimeExports.jsx(
         "button",
@@ -96653,11 +96894,11 @@ function SizeStepper({ value, disabled, onPick, onStep }) {
 }
 function SizeList({ value, disabled, onPick }) {
   const t2 = useT();
-  const [open, setOpen] = reactExports$1.useState(false);
+  const [open2, setOpen] = reactExports$1.useState(false);
   const ref = reactExports$1.useRef(null);
   const input = useSizeInput(value, onPick);
   reactExports$1.useEffect(() => {
-    if (!open) return;
+    if (!open2) return;
     const onMouseDown = (event) => {
       if (ref.current && !ref.current.contains(event.target)) setOpen(false);
     };
@@ -96670,7 +96911,7 @@ function SizeList({ value, disabled, onPick }) {
       document.removeEventListener("mousedown", onMouseDown, true);
       document.removeEventListener("keydown", onKeyDown, true);
     };
-  }, [open]);
+  }, [open2]);
   return /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "rsize", ref, children: [
     /* @__PURE__ */ jsxRuntimeExports.jsx(
       "input",
@@ -96704,14 +96945,14 @@ function SizeList({ value, disabled, onPick }) {
         className: "rsize__caret",
         "aria-label": t2("Choose a font size"),
         "aria-haspopup": "listbox",
-        "aria-expanded": open,
+        "aria-expanded": open2,
         disabled,
         onMouseDown: (event) => event.preventDefault(),
         onClick: () => setOpen((current2) => !current2),
         children: "▾"
       }
     ),
-    open && /* @__PURE__ */ jsxRuntimeExports.jsx("ul", { className: "rsize__list", role: "listbox", onMouseDown: (event) => event.preventDefault(), children: TEXT_SIZES.map((size2) => /* @__PURE__ */ jsxRuntimeExports.jsx("li", { children: /* @__PURE__ */ jsxRuntimeExports.jsx(
+    open2 && /* @__PURE__ */ jsxRuntimeExports.jsx("ul", { className: "rsize__list", role: "listbox", onMouseDown: (event) => event.preventDefault(), children: TEXT_SIZES.map((size2) => /* @__PURE__ */ jsxRuntimeExports.jsx("li", { children: /* @__PURE__ */ jsxRuntimeExports.jsx(
       "button",
       {
         type: "button",
@@ -96831,7 +97072,7 @@ function TablePicker({
   onPick
 }) {
   const t2 = useT();
-  const [open, setOpen] = reactExports$1.useState(false);
+  const [open2, setOpen] = reactExports$1.useState(false);
   const [hover, setHover] = reactExports$1.useState({ rows: 0, cols: 0 });
   const SIZE = 6;
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(
@@ -96853,11 +97094,11 @@ function TablePicker({
             title: t2("Drag across the grid to choose the table size"),
             compact,
             disabled,
-            active: open,
+            active: open2,
             onClick: () => setOpen((current2) => !current2)
           }
         ),
-        open && /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "rgrid__pop", role: "dialog", "aria-label": t2("Table size"), children: [
+        open2 && /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "rgrid__pop", role: "dialog", "aria-label": t2("Table size"), children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "rgrid__cells", onMouseLeave: () => setHover({ rows: 0, cols: 0 }), children: Array.from({ length: SIZE * SIZE }, (_, index2) => {
             const row = Math.floor(index2 / SIZE) + 1;
             const col = index2 % SIZE + 1;
@@ -97353,13 +97594,13 @@ function Ribbon({
   onOutline
 }) {
   const t2 = useT();
-  const onPage = view === "write" || view === "outline";
-  const editing = writable && onPage && commands !== null;
+  const onPage2 = view === "write" || view === "outline";
+  const editing = writable && onPage2 && commands !== null;
   const run2 = (action) => {
     if (commands) action(commands);
   };
   const [chosen, setChosen] = reactExports$1.useState("home");
-  const tab = onPage ? chosen : "view";
+  const tab = onPage2 ? chosen : "view";
   const { ribbonRef, bodyRef, collapsed } = useRibbonFolding(tab, view);
   return /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "ribbon", ref: ribbonRef, children: [
     /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "ribbon__tabs", children: /* @__PURE__ */ jsxRuntimeExports.jsx(
@@ -97374,7 +97615,7 @@ function Ribbon({
         ],
         onChange: (id2) => {
           setChosen(id2);
-          if (id2 === "home" && !onPage) onView("write");
+          if (id2 === "home" && !onPage2) onView("write");
         }
       }
     ) }),
@@ -97577,27 +97818,27 @@ ${row.source}`.toLowerCase().includes(needle)) : all;
   return /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "illus-panel", children: [
     /* @__PURE__ */ jsxRuntimeExports.jsxs("ul", { className: "illus-panel__list", children: [
       rows.map((row) => {
-        const open = expanded === row.id;
+        const open2 = expanded === row.id;
         return /* @__PURE__ */ jsxRuntimeExports.jsxs("li", { className: "illus-panel__entry", children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx(
             "button",
             {
               type: "button",
               className: "illus-panel__title",
-              onClick: () => setExpanded(open ? null : row.id),
-              title: open ? t2("Show less") : t2("Show the whole story and where it has been told"),
+              onClick: () => setExpanded(open2 ? null : row.id),
+              title: open2 ? t2("Show less") : t2("Show the whole story and where it has been told"),
               children: row.title
             }
           ),
-          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: open ? "illus-panel__body" : "illus-panel__body illus-panel__body--clamped", children: row.body }),
-          open && row.source && /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "illus-panel__source", children: t2("Source: {source}", { source: row.source }) }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: open2 ? "illus-panel__body" : "illus-panel__body illus-panel__body--clamped", children: row.body }),
+          open2 && row.source && /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "illus-panel__source", children: t2("Source: {source}", { source: row.source }) }),
           /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "illus-panel__meta", children: [
             /* @__PURE__ */ jsxRuntimeExports.jsx(
               "button",
               {
                 type: "button",
                 className: "link",
-                onClick: () => setExpanded(open ? null : row.id),
+                onClick: () => setExpanded(open2 ? null : row.id),
                 children: row.uses.length === 0 ? t2("Never used") : row.uses.length === 1 ? t2("Used once") : t2("Used {n} times", { n: row.uses.length })
               }
             ),
@@ -97638,7 +97879,7 @@ ${row.source}`.toLowerCase().includes(needle)) : all;
             ),
             /* @__PURE__ */ jsxRuntimeExports.jsx("button", { type: "button", className: "link", onClick: () => setRemoving(null), children: t2("Keep") })
           ] }),
-          open && /* @__PURE__ */ jsxRuntimeExports.jsx("ul", { className: "illus-panel__uses", children: row.uses.length === 0 ? /* @__PURE__ */ jsxRuntimeExports.jsx("li", { className: "illus-panel__use illus-panel__use--none", children: t2("This one has not been preached yet.") }) : row.uses.map((use) => (
+          open2 && /* @__PURE__ */ jsxRuntimeExports.jsx("ul", { className: "illus-panel__uses", children: row.uses.length === 0 ? /* @__PURE__ */ jsxRuntimeExports.jsx("li", { className: "illus-panel__use illus-panel__use--none", children: t2("This one has not been preached yet.") }) : row.uses.map((use) => (
             // Where it was told opens that sermon, as the Outline
             // tab's related rows do: the next question after "has
             // this congregation heard it" is "what did I say".
@@ -97726,22 +97967,22 @@ function writeFolded(folded) {
 }
 function Section({ title, children }) {
   const t2 = useT();
-  const [open, setOpen] = reactExports$1.useState(() => !readFolded().has(title));
+  const [open2, setOpen] = reactExports$1.useState(() => !readFolded().has(title));
   const toggle = () => {
     const folded = readFolded();
-    if (open) folded.add(title);
+    if (open2) folded.add(title);
     else folded.delete(title);
     writeFolded(folded);
-    setOpen(!open);
+    setOpen(!open2);
   };
-  return /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: open ? "insp-section" : "insp-section insp-section--folded", children: [
+  return /* @__PURE__ */ jsxRuntimeExports.jsxs("section", { className: open2 ? "insp-section" : "insp-section insp-section--folded", children: [
     /* @__PURE__ */ jsxRuntimeExports.jsx("h3", { className: "insp-section__title", children: /* @__PURE__ */ jsxRuntimeExports.jsxs(
       "button",
       {
         type: "button",
         className: "insp-section__fold",
-        "aria-expanded": open,
-        title: open ? t2("Collapse {title}", { title: t2(title) }) : t2("Show {title}", { title: t2(title) }),
+        "aria-expanded": open2,
+        title: open2 ? t2("Collapse {title}", { title: t2(title) }) : t2("Show {title}", { title: t2(title) }),
         onMouseDown: (event) => event.preventDefault(),
         onClick: toggle,
         children: [
@@ -97750,7 +97991,7 @@ function Section({ title, children }) {
         ]
       }
     ) }),
-    open && children
+    open2 && children
   ] });
 }
 function Row$1({ label, wrap: wrap2, children }) {
@@ -99029,7 +99270,35 @@ function Sheet({ title, ariaLabel, onClose, children, size: size2 = "narrow", st
     return () => window.removeEventListener("keydown", onKeyDown);
   }, [onClose, floating]);
   reactExports$1.useEffect(() => {
-    if (floating) panel.current?.focus();
+    const before = document.activeElement instanceof HTMLElement ? document.activeElement : null;
+    const own = panel.current;
+    if (own && !own.contains(document.activeElement)) {
+      const first2 = floating ? null : own.querySelector("input:not([disabled]), select:not([disabled]), textarea:not([disabled])");
+      (first2 ?? own).focus();
+    }
+    return () => {
+      if (before && document.contains(before) && !floating) before.focus();
+    };
+  }, [floating]);
+  reactExports$1.useEffect(() => {
+    if (floating) return;
+    const onKeyDown = (event) => {
+      if (event.key !== "Tab" || !panel.current) return;
+      const stops = [...panel.current.querySelectorAll('a[href], button:not([disabled]), input:not([disabled]), select:not([disabled]), textarea:not([disabled]), [tabindex]:not([tabindex="-1"])')].filter((element) => element.offsetParent !== null);
+      if (stops.length === 0) return;
+      const first2 = stops[0];
+      const last = stops[stops.length - 1];
+      const inside = panel.current.contains(document.activeElement);
+      if (event.shiftKey && (document.activeElement === first2 || !inside)) {
+        event.preventDefault();
+        last.focus();
+      } else if (!event.shiftKey && (document.activeElement === last || !inside)) {
+        event.preventDefault();
+        first2.focus();
+      }
+    };
+    window.addEventListener("keydown", onKeyDown);
+    return () => window.removeEventListener("keydown", onKeyDown);
   }, [floating]);
   reactExports$1.useEffect(() => {
     if (!floating) return;
@@ -99083,7 +99352,8 @@ function Sheet({ title, ariaLabel, onClose, children, size: size2 = "narrow", st
       className: classes.filter(Boolean).join(" "),
       role: "dialog",
       "aria-label": ariaLabel,
-      tabIndex: floating ? -1 : void 0,
+      "aria-modal": floating ? void 0 : true,
+      tabIndex: -1,
       style: place ? { left: place.x, top: place.y, transform: "none" } : void 0,
       onClick: (event) => event.stopPropagation(),
       children: [
@@ -99600,15 +99870,15 @@ function compile(language) {
   const cached = compiled.get(language);
   if (cached) return cached;
   const spoken = SPOKEN[language];
-  const [open, close2] = edges(spoken);
+  const [open2, close2] = edges(spoken);
   const trail = "[.,!?。、，？！]?";
   const group = (sources) => `(?:${sources.join("|")})`;
   const result = {
     spoken,
-    split: new RegExp(`(${open}${group([...spoken.paragraph, ...spoken.point])}${close2}${trail})`, "iu"),
-    paragraph: new RegExp(`${open}${group(spoken.paragraph)}${close2}${trail}\\s*`, "giu"),
-    point: new RegExp(`${open}${group(spoken.point)}${close2}${trail}\\s*`, "giu"),
-    marks: spoken.marks.map(([source, mark]) => [new RegExp(`\\s*${open}${source}${close2}${spoken.cjk ? "[。、，？！.,!?:;]?" : "[.,!?:;]?"}`, "giu"), mark])
+    split: new RegExp(`(${open2}${group([...spoken.paragraph, ...spoken.point])}${close2}${trail})`, "iu"),
+    paragraph: new RegExp(`${open2}${group(spoken.paragraph)}${close2}${trail}\\s*`, "giu"),
+    point: new RegExp(`${open2}${group(spoken.point)}${close2}${trail}\\s*`, "giu"),
+    marks: spoken.marks.map(([source, mark]) => [new RegExp(`\\s*${open2}${source}${close2}${spoken.cjk ? "[。、，？！.,!?:;]?" : "[.,!?:;]?"}`, "giu"), mark])
   };
   compiled.set(language, result);
   return result;
@@ -99981,7 +100251,39 @@ function useDictation({ commands, writable, microphone, onMicrophone }) {
   );
   return { phase, progress, seconds, level, queued, error, size: size2, microphones, microphone, setMicrophone, toggle, pause, resume, done, download, dismiss };
 }
+function sermonFingerprint(sermon) {
+  const canonical = (value, top) => Array.isArray(value) ? value.map((entry) => canonical(entry, false)) : value && typeof value === "object" ? Object.fromEntries(
+    Object.keys(value).filter((key2) => !(top && key2 === "updatedAt") && value[key2] !== void 0).sort().map((key2) => [key2, canonical(value[key2], false)])
+  ) : value;
+  return hash64(JSON.stringify(canonical(sermon, true)));
+}
+function hash64(text) {
+  let a2 = 2166136261;
+  let b2 = 16777619 ^ text.length;
+  for (let i2 = 0; i2 < text.length; i2++) {
+    const code2 = text.charCodeAt(i2);
+    a2 = Math.imul(a2 ^ code2, 16777619);
+    b2 = Math.imul(b2 ^ code2, 1540483477) ^ b2 >>> 15;
+  }
+  return (a2 >>> 0).toString(16).padStart(8, "0") + (b2 >>> 0).toString(16).padStart(8, "0");
+}
+const open = /* @__PURE__ */ new Set();
+function registerDraft(draft) {
+  open.add(draft);
+  return () => {
+    open.delete(draft);
+  };
+}
+async function keepDrafts() {
+  await Promise.all([...open].map((draft) => draft.keep().catch(() => void 0)));
+}
+async function flushDrafts() {
+  await Promise.all([...open].map((draft) => draft.flush().catch(() => void 0)));
+}
 const AUTOSAVE_DELAY_MS = 900;
+function retryDelay(failures) {
+  return Math.min(6e4, 5e3 * 2 ** Math.max(0, failures - 1));
+}
 function parseTags(text) {
   return text.split(",").map((tag) => tag.trim()).filter(Boolean);
 }
@@ -100000,51 +100302,63 @@ function useSermonDraft(sermon, filePath, writable, onChanged) {
   const [missing, setMissing] = reactExports$1.useState(false);
   const draftRef = reactExports$1.useRef(draft);
   const pathRef = reactExports$1.useRef(path);
+  const baseFingerprint = reactExports$1.useRef(sermonFingerprint(sermon));
   const timer = reactExports$1.useRef(null);
   const pending2 = reactExports$1.useRef(false);
   const conflictRef = reactExports$1.useRef(null);
   const titleField = reactExports$1.useRef(null);
   const renameDue = reactExports$1.useRef(false);
+  const inFlight = reactExports$1.useRef(null);
+  const again = reactExports$1.useRef(false);
+  const failures = reactExports$1.useRef(0);
+  const retry = reactExports$1.useRef(null);
   reactExports$1.useEffect(() => {
     pathRef.current = path;
   }, [path]);
-  reactExports$1.useEffect(() => {
-    setDraft(sermon);
-    draftRef.current = sermon;
-    setTagTextState(sermon.tags.join(", "));
-    tagTextRef.current = sermon.tags.join(", ");
-    setSaveState("idle");
-    conflictRef.current = null;
-    setConflict(null);
-    setMissing(false);
-  }, [sermon]);
-  reactExports$1.useEffect(() => {
-    setPath(filePath);
-    pathRef.current = filePath;
-  }, [filePath]);
   const setTagText = reactExports$1.useCallback((text) => {
     tagTextRef.current = text;
     setTagTextState(text);
   }, []);
-  const adopt = reactExports$1.useCallback((fresh) => {
-    draftRef.current = fresh;
-    setDraft(fresh);
-    setTagTextState(fresh.tags.join(", "));
-    tagTextRef.current = fresh.tags.join(", ");
-    conflictRef.current = null;
-    setConflict(null);
-    setMissing(false);
-    setSaveState("idle");
-    pending2.current = false;
+  const clearTimers = reactExports$1.useCallback(() => {
     if (timer.current) clearTimeout(timer.current);
-    setLoaded((n2) => n2 + 1);
+    timer.current = null;
+    if (retry.current) clearTimeout(retry.current);
+    retry.current = null;
   }, []);
+  const adopt = reactExports$1.useCallback(
+    (fresh, asBase = true) => {
+      if (asBase) baseFingerprint.current = sermonFingerprint(fresh);
+      draftRef.current = fresh;
+      setDraft(fresh);
+      setTagTextState(fresh.tags.join(", "));
+      tagTextRef.current = fresh.tags.join(", ");
+      conflictRef.current = null;
+      setConflict(null);
+      setMissing(false);
+      setSaveState("idle");
+      pending2.current = false;
+      failures.current = 0;
+      clearTimers();
+      setLoaded((n2) => n2 + 1);
+    },
+    [clearTimers]
+  );
+  const opened = reactExports$1.useRef(sermon);
+  reactExports$1.useEffect(() => {
+    if (sermon === opened.current || sermon === draftRef.current) return;
+    opened.current = sermon;
+    adopt(sermon);
+  }, [sermon, adopt]);
+  reactExports$1.useEffect(() => {
+    setPath(filePath);
+    pathRef.current = filePath;
+  }, [filePath]);
   reactExports$1.useEffect(() => {
     return window.api.onSermonFileChanged((changed) => {
       if (changed !== pathRef.current) return;
       void window.api.readSermon(changed).then((fresh) => {
-        if (fresh.updatedAt === draftRef.current.updatedAt) return;
-        const dirty = pending2.current || saveState === "dirty" || saveState === "saving";
+        if (fresh.updatedAt === draftRef.current.updatedAt && sermonFingerprint(fresh) === baseFingerprint.current) return;
+        const dirty = pending2.current || inFlight.current !== null || saveState === "dirty" || saveState === "saving" || saveState === "error";
         if (dirty) {
           if (timer.current) clearTimeout(timer.current);
           conflictRef.current = fresh;
@@ -100053,27 +100367,63 @@ function useSermonDraft(sermon, filePath, writable, onChanged) {
       }).catch(() => setMissing(true));
     });
   }, [adopt, saveState]);
-  const save = reactExports$1.useCallback(async () => {
-    if (conflictRef.current) return;
+  const writeOnce = reactExports$1.useCallback(async () => {
     pending2.current = false;
+    if (timer.current) clearTimeout(timer.current);
+    timer.current = null;
     setSaveState("saving");
     const tags = parseTags(tagTextRef.current);
     if (!sameTags(tags, draftRef.current.tags)) draftRef.current = { ...draftRef.current, tags };
     const keepName = titleField.current !== null && document.activeElement === titleField.current;
     renameDue.current = keepName;
+    const sent = draftRef.current;
     try {
-      const result = await window.api.writeSermon(draftRef.current, pathRef.current, { keepName });
+      const result = await window.api.writeSermon(sent, pathRef.current, { keepName, base: sent.updatedAt, baseFingerprint: baseFingerprint.current });
+      failures.current = 0;
+      if (retry.current) clearTimeout(retry.current);
+      retry.current = null;
+      if (result.conflict) {
+        conflictRef.current = result.conflict;
+        setConflict(result.conflict);
+        pending2.current = true;
+        setSaveState("dirty");
+        return;
+      }
       pathRef.current = result.filePath;
       setPath(result.filePath);
+      if (result.fingerprint) baseFingerprint.current = result.fingerprint;
       draftRef.current = { ...draftRef.current, updatedAt: result.updatedAt };
       setDraft(draftRef.current);
-      setSaveState("saved");
+      setSaveState(pending2.current ? "dirty" : "saved");
       onChanged();
     } catch (cause) {
       setSaveMessage(ipcMessage(cause));
       setSaveState("error");
+      pending2.current = true;
+      failures.current += 1;
+      if (retry.current) clearTimeout(retry.current);
+      retry.current = setTimeout(() => {
+        retry.current = null;
+        void saveRef.current();
+      }, retryDelay(failures.current));
     }
   }, [onChanged]);
+  const save = reactExports$1.useCallback(() => {
+    if (inFlight.current) {
+      again.current = true;
+      return inFlight.current;
+    }
+    const run2 = (async () => {
+      do {
+        again.current = false;
+        await writeOnce();
+      } while (again.current);
+    })().finally(() => {
+      inFlight.current = null;
+    });
+    inFlight.current = run2;
+    return run2;
+  }, [writeOnce]);
   const scheduleSave = reactExports$1.useCallback(() => {
     if (!writable) return;
     pending2.current = true;
@@ -100087,25 +100437,42 @@ function useSermonDraft(sermon, filePath, writable, onChanged) {
     return save();
   }, [save, writable]);
   const discardPending = reactExports$1.useCallback(() => {
-    if (timer.current) clearTimeout(timer.current);
-    timer.current = null;
+    clearTimers();
     pending2.current = false;
-  }, []);
+    renameDue.current = false;
+  }, [clearTimers]);
   const saveRef = reactExports$1.useRef(save);
   reactExports$1.useEffect(() => {
     saveRef.current = save;
   }, [save]);
+  const flushRef = reactExports$1.useRef(async () => void 0);
+  flushRef.current = async () => {
+    titleField.current?.blur();
+    if (!writable) return;
+    if (!pending2.current && !renameDue.current) {
+      await inFlight.current;
+      return;
+    }
+    if (timer.current) clearTimeout(timer.current);
+    await saveRef.current();
+  };
+  const keepRef = reactExports$1.useRef(async () => void 0);
+  keepRef.current = async () => {
+    if (!writable) return;
+    if (!pending2.current && !renameDue.current && inFlight.current === null) return;
+    const tags = parseTags(tagTextRef.current);
+    const draft2 = sameTags(tags, draftRef.current.tags) ? draftRef.current : { ...draftRef.current, tags };
+    await window.api.keepDraft(draft2, pathRef.current);
+  };
   reactExports$1.useEffect(() => {
-    const flush = () => {
-      titleField.current?.blur();
-      if (!pending2.current && !renameDue.current) return;
-      if (timer.current) clearTimeout(timer.current);
-      void saveRef.current();
-    };
+    const unregister = registerDraft({ flush: () => flushRef.current(), keep: () => keepRef.current() });
+    const flush = () => void flushRef.current();
     window.addEventListener("beforeunload", flush);
     return () => {
+      unregister();
       window.removeEventListener("beforeunload", flush);
       flush();
+      if (retry.current) clearTimeout(retry.current);
     };
   }, []);
   const updateMeta = reactExports$1.useCallback(
@@ -100119,7 +100486,7 @@ function useSermonDraft(sermon, filePath, writable, onChanged) {
   );
   const onBlocksChange = reactExports$1.useCallback(
     (blocks) => {
-      draftRef.current = { ...draftRef.current, blocks };
+      draftRef.current = { ...draftRef.current, blocks: carryUnknownFields(blocks, draftRef.current.blocks) };
       setDraft(draftRef.current);
       scheduleSave();
     },
@@ -100138,8 +100505,13 @@ function useSermonDraft(sermon, filePath, writable, onChanged) {
     void saveNow();
   }, [conflict, adopt, saveNow]);
   const keepMine = reactExports$1.useCallback(() => {
+    const chosen = conflictRef.current;
     conflictRef.current = null;
     setConflict(null);
+    if (chosen) {
+      draftRef.current = { ...draftRef.current, updatedAt: chosen.updatedAt };
+      baseFingerprint.current = sermonFingerprint(chosen);
+    }
     void saveNow();
   }, [saveNow]);
   const dismissMissing = reactExports$1.useCallback(() => setMissing(false), []);
@@ -100165,8 +100537,8 @@ function useSermonDraft(sermon, filePath, writable, onChanged) {
     discardPending,
     useDisk,
     keepMine,
-    /** Take a kept version as the draft, whole: History's Restore. */
-    replaceWith: adopt
+    /** Take a kept version as the draft, whole: History's Restore. The folder's copy stays the base. */
+    replaceWith: (version) => adopt(version, false)
   };
 }
 function renderView(sermon, mode, handout, settings, breaks = [], notes = [], outline = DEFAULT_OUTLINE_OPTIONS, language = "en") {
@@ -100374,7 +100746,7 @@ function EditorPane({
     },
     [commands, onInspector]
   );
-  const onPage = view === "write" || view === "outline";
+  const onPage2 = view === "write" || view === "outline";
   const previewHtml = reactExports$1.useMemo(
     () => view !== "handout" ? "" : renderView(draft, PREVIEW_MODE[view], handout, look, breaksRef.current, notesRef.current, outlineShown, language),
     [draft, view, handout, look, outlineShown, language]
@@ -100412,7 +100784,7 @@ function EditorPane({
       if (document.querySelector(".podium")) return;
       if (event.shiftKey && event.key.toLowerCase() === "d") {
         event.preventDefault();
-        if (onPage) dictation.toggle();
+        if (onPage2) dictation.toggle();
         return;
       }
       if (event.shiftKey || event.key.toLowerCase() !== "p") return;
@@ -100421,21 +100793,21 @@ function EditorPane({
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [print, dictation.toggle, onPage, dictation]);
+  }, [print, dictation.toggle, onPage2, dictation]);
   reactExports$1.useEffect(
     () => window.api.onMenuCommand((command2) => {
       if (document.querySelector(".podium")) return;
       if (command2 === "save") void doc2.saveNow();
       else if (command2 === "print") void print();
-      else if (command2 === "find" && onPage) commands?.toggleFind();
+      else if (command2 === "find" && onPage2) commands?.toggleFind();
       else if (command2 === "view:write") setView("write");
       else if (command2 === "view:outline") setView("outline");
       else if (command2 === "view:handout") setView("handout");
       else if (command2 === "preach") onPreach(draftRef.current, pathRef.current);
     }),
-    [doc2, print, onPage, commands, onPreach, draftRef, pathRef]
+    [doc2, print, onPage2, commands, onPreach, draftRef, pathRef]
   );
-  const editing = writable && onPage && commands !== null;
+  const editing = writable && onPage2 && commands !== null;
   const run2 = reactExports$1.useCallback(
     (action) => {
       if (commands) action(commands);
@@ -100551,7 +100923,7 @@ function EditorPane({
         /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "notice__message selectable", children: note }),
         /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "notice__actions", children: /* @__PURE__ */ jsxRuntimeExports.jsx("button", { type: "button", className: "link", onClick: () => setNote(null), children: t2("Dismiss") }) })
       ] }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "editor-body", hidden: !onPage, children: /* @__PURE__ */ jsxRuntimeExports.jsx(
+      /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "editor-body", hidden: !onPage2, children: /* @__PURE__ */ jsxRuntimeExports.jsx(
         SermonEditor,
         {
           sermon: draft,
@@ -100560,7 +100932,7 @@ function EditorPane({
           onSaveNow: doc2.saveNow,
           look,
           onLook: updateLook,
-          hidden: !onPage,
+          hidden: !onPage2,
           outline: view === "outline",
           outlineOptions: outline,
           onCommands: setCommands,
@@ -100627,7 +100999,7 @@ function EditorPane({
         onClose: () => setHistoryOpen(false),
         onRestore: (version) => {
           void window.api.keepHistory(pathRef.current, { id: draft.id, datePreached: draft.datePreached }).catch(() => null).then(() => {
-            doc2.replaceWith({ ...version, id: draft.id, updatedAt: (/* @__PURE__ */ new Date()).toISOString() });
+            doc2.replaceWith({ ...version, id: draft.id, updatedAt: draftRef.current.updatedAt });
             setHistoryOpen(false);
             setNote(t2("Restored. The previous draft is kept in History."));
             void doc2.saveNow();
@@ -100662,16 +101034,16 @@ function EditorPane({
         defaultLength: pulpit.length,
         onLength: (minutes2) => doc2.updateMeta(minutes2 === null ? { lengthMinutes: void 0 } : { lengthMinutes: minutes2 }),
         sermon: draft,
-        activeId: onPage ? active.blockId : null,
+        activeId: onPage2 ? active.blockId : null,
         onJump: (id2) => {
-          if (!onPage) setView("write");
+          if (!onPage2) setView("write");
           commands?.jumpTo(id2);
         },
         onOpenSermon,
         onLibrary: openLibrary,
         stories: {
           writable,
-          canInsert: writable && onPage && commands !== null,
+          canInsert: writable && onPage2 && commands !== null,
           onInsert: (illustration) => commands?.insertIllustration(illustration),
           draft: libraryDraft,
           refreshKey: draft.updatedAt
@@ -101448,7 +101820,7 @@ function PodiumView({ sermon, onExit }) {
             setShowSettings(true);
             break;
           case "?":
-            setShowHelp((open) => !open);
+            setShowHelp((open2) => !open2);
             break;
           case " ":
           case "Enter":
@@ -101558,7 +101930,7 @@ function PodiumView({ sermon, onExit }) {
           adjustTarget(5);
           break;
         case "?":
-          setShowHelp((open) => !open);
+          setShowHelp((open2) => !open2);
           break;
         default:
           if (/^[1-9]$/.test(event.key)) jumpSection(Number(event.key));
@@ -101821,7 +102193,7 @@ function RecoveryNotice({ refreshKey, onOpen }) {
           disabled: busy,
           onClick: () => {
             setBusy(true);
-            void window.api.restoreRecovery(first2.id).then((result) => {
+            void flushDrafts().then(() => window.api.restoreRecovery(first2.id)).then((result) => {
               done(first2.id);
               onOpen(result.filePath);
             }).catch((cause) => setError(ipcMessage(cause))).finally(() => setBusy(false));
@@ -102671,29 +103043,29 @@ function SermonList({ hits, sermons, byYear, byBook, openPath, onOpen, writable,
   const hitYears = reactExports$1.useMemo(() => new Set(years.map((group) => group.year)), [years]);
   reactExports$1.useEffect(() => {
     const newest = years.find((group) => group.year !== UNDATED)?.year;
-    setOpenYears((open) => {
-      if (newest && ![...open].some((year) => hitYears.has(year))) return /* @__PURE__ */ new Set([...open, newest]);
-      return open;
+    setOpenYears((open2) => {
+      if (newest && ![...open2].some((year) => hitYears.has(year))) return /* @__PURE__ */ new Set([...open2, newest]);
+      return open2;
     });
   }, [years, hitYears]);
   const fewHits = byYear && hits.length <= 12;
   const isOpen = (year) => year === UNDATED || fewHits || openYears.has(year);
-  const toggleYear = (year) => setOpenYears((open) => {
-    const next = new Set(open);
+  const toggleYear = (year) => setOpenYears((open2) => {
+    const next = new Set(open2);
     if (next.has(year)) next.delete(year);
     else next.add(year);
     return next;
   });
   const jumpTo = (year) => {
     if (openYears.has(year)) {
-      setOpenYears((open) => {
-        const next = new Set(open);
+      setOpenYears((open2) => {
+        const next = new Set(open2);
         next.delete(year);
         return next;
       });
       return;
     }
-    setOpenYears((open) => /* @__PURE__ */ new Set([...open, year]));
+    setOpenYears((open2) => /* @__PURE__ */ new Set([...open2, year]));
     requestAnimationFrame(() => yearRefs.current.get(year)?.scrollIntoView({ block: "start", behavior: "smooth" }));
   };
   const item = (hit) => {
@@ -102759,7 +103131,7 @@ function SermonList({ hits, sermons, byYear, byBook, openPath, onOpen, writable,
         header,
         evicted.length > 0 && /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "library__failures", children: /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "library__failures-summary", children: evicted.length === 1 ? t2("1 sermon is in iCloud and not yet downloaded to this Mac.") : t2("{n} sermons are in iCloud and not yet downloaded to this Mac.", { n: evicted.length }) }) }),
         failures.length > 0 && /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "library__failures", children: [
-          /* @__PURE__ */ jsxRuntimeExports.jsx("button", { type: "button", className: "library__failures-summary", onClick: () => setShowFailures((open) => !open), children: failures.length === 1 ? t2("1 file could not be read") : t2("{n} files could not be read", { n: failures.length }) }),
+          /* @__PURE__ */ jsxRuntimeExports.jsx("button", { type: "button", className: "library__failures-summary", onClick: () => setShowFailures((open2) => !open2), children: failures.length === 1 ? t2("1 file could not be read") : t2("{n} files could not be read", { n: failures.length }) }),
           showFailures && /* @__PURE__ */ jsxRuntimeExports.jsx("ul", { className: "library__failures-list", children: failures.map((failure) => /* @__PURE__ */ jsxRuntimeExports.jsxs("li", { className: "library__failures-item", children: [
             /* @__PURE__ */ jsxRuntimeExports.jsx("button", { type: "button", className: "link", onClick: () => void window.api.revealSermon(failure.path), title: t2("Show the file on disk"), children: failure.path.split(/[\\/]/).pop() }),
             /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "library__failures-reason selectable", children: failure.reason })
@@ -103145,12 +103517,12 @@ function LibraryColumn({
     }
   });
   const toggleExpanded = () => {
-    setExpanded((open) => {
+    setExpanded((open2) => {
       try {
-        localStorage.setItem(FOLD_KEY, open ? "1" : "0");
+        localStorage.setItem(FOLD_KEY, open2 ? "1" : "0");
       } catch {
       }
-      return !open;
+      return !open2;
     });
   };
   const [beyond, setBeyond] = reactExports$1.useState(0);
@@ -103473,11 +103845,11 @@ function LibraryColumn({
     ] })
   ] });
 }
-const STOPPED = msg("Something went wrong");
+const STOPPED$1 = msg("Something went wrong");
 const SAVED = msg("Your sermon was saved as you typed, so nothing is lost. Open it again, or go back to the library.");
 const AGAIN = msg("Open it again");
 const BACK = msg("Back to the library");
-class Boundary extends reactExports$1.Component {
+let Boundary$1 = class Boundary extends reactExports$1.Component {
   state = { error: null };
   static getDerivedStateFromError(error) {
     return { error };
@@ -103498,7 +103870,7 @@ class Boundary extends reactExports$1.Component {
       /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "cell cell--toolbar topbar" }),
       /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "cell cell--main", children: /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "app-empty page-fault", role: "alert", children: [
         /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "app-empty__mark", "aria-hidden": "true", children: /* @__PURE__ */ jsxRuntimeExports.jsx(TriangleAlert, { size: 28, strokeWidth: 1.5 }) }),
-        /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "app-empty__title", children: t2(STOPPED) }),
+        /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "app-empty__title", children: t2(STOPPED$1) }),
         /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "app-empty__hint", children: t2(SAVED) }),
         /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "page-fault__actions", children: [
           /* @__PURE__ */ jsxRuntimeExports.jsx("button", { type: "button", className: "button button--primary", onClick: onReopen, children: t2(AGAIN) }),
@@ -103508,10 +103880,47 @@ class Boundary extends reactExports$1.Component {
       ] }) })
     ] });
   }
-}
+};
 function PageBoundary(props) {
   const t2 = useT();
-  return /* @__PURE__ */ jsxRuntimeExports.jsx(Boundary, { ...props, t: t2 });
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(Boundary$1, { ...props, t: t2 });
+}
+const STOPPED = msg("Something went wrong");
+const PODIUM_STOPPED = msg("The podium stopped. Your sermon is safe. Leave, then click Preach to open the podium again.");
+const PART_STOPPED = msg("This part of the window stopped. Your sermons are safe.");
+class Boundary2 extends reactExports$1.Component {
+  state = { error: null };
+  static getDerivedStateFromError(error) {
+    return { error };
+  }
+  componentDidCatch(error, info) {
+    console.error(`The ${this.props.part} stopped:`, error, info.componentStack);
+    const where = (info.componentStack ?? "").trim().split("\n").slice(0, 3).map((line) => line.trim()).join(" < ");
+    window.api.report(`The ${this.props.part} stopped: ${error.message}${where ? ` (${where})` : ""}`);
+  }
+  componentDidUpdate(previous) {
+    if (this.state.error && previous.resetKey !== this.props.resetKey) this.setState({ error: null });
+  }
+  render() {
+    const { error } = this.state;
+    if (!error) return this.props.children;
+    const { t: t2, hint, action, cover } = this.props;
+    const body = /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "app-empty page-fault", role: "alert", children: [
+      /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "app-empty__mark", "aria-hidden": "true", children: /* @__PURE__ */ jsxRuntimeExports.jsx(TriangleAlert, { size: 28, strokeWidth: 1.5 }) }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "app-empty__title", children: t2(STOPPED) }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "app-empty__hint", children: t2(hint) }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "page-fault__actions", children: /* @__PURE__ */ jsxRuntimeExports.jsx("button", { type: "button", className: "button button--primary", onClick: () => {
+        this.setState({ error: null });
+        action.run();
+      }, children: t2(action.label) }) }),
+      /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "page-fault__detail selectable", children: error.message })
+    ] });
+    return cover ? /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "fault-cover", children: body }) : body;
+  }
+}
+function FaultBoundary(props) {
+  const t2 = useT();
+  return /* @__PURE__ */ jsxRuntimeExports.jsx(Boundary2, { ...props, t: t2 });
 }
 const SIZES = [8, 9, 10, 10.5, 11, 12, 13, 13.2, 14, 16, 18, 20, 21.6, 24, 28, 30, 36];
 const INDENTS = [
@@ -103770,7 +104179,7 @@ function KeyboardTab() {
 }
 const DICTIONARY_FILE = "dictionary.json";
 const VOICE_SIZE = { quick: "76 MB", fine: "238 MB" };
-const FINE_BY_DEFAULT = ["zh", "ja", "ko"];
+const FINE_BY_DEFAULT = ["zh", "zh-Hant", "ja", "ko"];
 function voiceQualityFor(language, chosen) {
   return chosen ?? (FINE_BY_DEFAULT.includes(language) ? "fine" : "quick");
 }
@@ -103853,7 +104262,8 @@ function GeneralTab({ app, editor, folder, onApp, onEditor }) {
     /* @__PURE__ */ jsxRuntimeExports.jsxs(Group, { title: t2("If something goes wrong"), children: [
       /* @__PURE__ */ jsxRuntimeExports.jsx(Row, { label: t2("The log"), hint: t2("What the app did and when, for reporting a problem. Nothing leaves this computer unless you send it."), children: /* @__PURE__ */ jsxRuntimeExports.jsx("button", { type: "button", className: "button button--small", onClick: () => void window.api.showLog(), children: t2("Show the log") }) }),
       /* @__PURE__ */ jsxRuntimeExports.jsx(Row, { label: t2("Something to report"), hint: t2("A new email to {email}, with the version and system filled in. Describe what you did just before, and attach the log if you can.", { email: SUPPORT_EMAIL }), children: /* @__PURE__ */ jsxRuntimeExports.jsx("button", { type: "button", className: "button button--small", onClick: () => void window.api.writeToUs(), children: t2("Contact us") }) })
-    ] })
+    ] }),
+    /* @__PURE__ */ jsxRuntimeExports.jsx(Group, { children: /* @__PURE__ */ jsxRuntimeExports.jsx(Row, { label: t2("Third-party notices"), hint: t2("The open-source software SermonDesk is built on, with the licence each is used under."), children: /* @__PURE__ */ jsxRuntimeExports.jsx("button", { type: "button", className: "button button--small", onClick: () => void window.api.showNotices(), children: t2("Open") }) }) })
   ] });
 }
 function FolderTab({ folder, cloudFolders, onChooseFolder, onUseCloudFolder, onConnectCloudFolder, onDisconnectCloudFolder }) {
@@ -104637,7 +105047,7 @@ function TagPage({ tag, onClose, onOpen, onTag, onChapter }) {
     }
   );
 }
-function TidySheet({ onClose, onChanged }) {
+function TidySheet({ onClose, onChanged, onSermonsRewritten }) {
   const t2 = useT();
   const [tags, setTags] = reactExports$1.useState([]);
   const [tagsFile, setTagsFile] = reactExports$1.useState(EMPTY_TAGS);
@@ -104674,12 +105084,14 @@ function TidySheet({ onClose, onChanged }) {
     setBusy(from2);
     setError(null);
     try {
+      await flushDrafts();
       const changed = await window.api.renameTag(from2, target);
       setNote(changed === 1 ? t2("1 sermon is now tagged “{to}” instead of “{from}”.", { to: target, from: from2 }) : t2("{n} sermons are now tagged “{to}” instead of “{from}”.", { n: changed, to: target, from: from2 }));
       setRenaming(null);
       setNewName("");
       load();
       onChanged();
+      onSermonsRewritten();
     } catch (cause) {
       setError(describe$1(cause));
     } finally {
@@ -104717,10 +105129,12 @@ function TidySheet({ onClose, onChanged }) {
     setBusy(tag);
     setError(null);
     try {
+      await flushDrafts();
       const marked = await window.api.promoteTag(tag);
       setNote(marked === 1 ? t2("1 sermon is now for {tag}, and the tag was removed from it.", { tag }) : t2("{n} sermons are now for {tag}, and the tag was removed from them.", { n: marked, tag }));
       load();
       onChanged();
+      onSermonsRewritten();
     } catch (cause) {
       setError(describe$1(cause));
     } finally {
@@ -104913,6 +105327,7 @@ function Sheets({
   onBookPick,
   onSettingsChanged,
   onOpenSermon,
+  onReloadOpen,
   onWritePlanned,
   onRefresh
 }) {
@@ -104974,7 +105389,7 @@ function Sheets({
         onSaved: () => void onRefresh()
       }
     ),
-    sheet?.kind === "tidy" && /* @__PURE__ */ jsxRuntimeExports.jsx(TidySheet, { onClose: () => onSheet(null), onChanged: () => void onRefresh() }),
+    sheet?.kind === "tidy" && /* @__PURE__ */ jsxRuntimeExports.jsx(TidySheet, { onClose: () => onSheet(null), onChanged: () => void onRefresh(), onSermonsRewritten: onReloadOpen }),
     sheet?.kind === "tag" && /* @__PURE__ */ jsxRuntimeExports.jsx(
       TagPage,
       {
@@ -105013,25 +105428,25 @@ function Sheets({
     )
   ] });
 }
-function useDemoScenes({ open, narrow, openLibrary, setPodium, setSheet }) {
+function useDemoScenes({ open: open2, narrow, openLibrary, setPodium, setSheet }) {
   const scene = document.documentElement.dataset["scene"] ?? "";
   const [scenePlayed, setScenePlayed] = reactExports$1.useState(false);
   reactExports$1.useEffect(() => {
-    if (scenePlayed || !open) return;
+    if (scenePlayed || !open2) return;
     setScenePlayed(true);
-    if (scene === "preach") setPodium(open.sermon);
+    if (scene === "preach") setPodium(open2.sermon);
     if (scene === "map") setSheet({ kind: "map" });
     if (scene === "library" && narrow) openLibrary();
-  }, [scene, scenePlayed, open, narrow, openLibrary, setPodium, setSheet]);
+  }, [scene, scenePlayed, open2, narrow, openLibrary, setPodium, setSheet]);
   const [sceneView, setSceneView] = reactExports$1.useState(null);
   reactExports$1.useEffect(() => {
     const onScene = (event) => {
       const next = event.detail;
-      if (!open) return;
+      if (!open2) return;
       setSheet((current2) => next === "map" ? { kind: "map" } : current2?.kind === "map" ? null : current2);
       if (next === "map") return;
       if (next === "preach") {
-        setPodium(open.sermon);
+        setPodium(open2.sermon);
         return;
       }
       setPodium(null);
@@ -105043,7 +105458,7 @@ function useDemoScenes({ open, narrow, openLibrary, setPodium, setSheet }) {
     };
     window.addEventListener("demo:scene", onScene);
     return () => window.removeEventListener("demo:scene", onScene);
-  }, [open, openLibrary, setPodium, setSheet]);
+  }, [open2, openLibrary, setPodium, setSheet]);
   return { scene, sceneView };
 }
 function useUpdateReady() {
@@ -105055,7 +105470,7 @@ function useUpdateReady() {
   }, []);
   return { updateShown: update && !later ? update : null, updateLater: () => setLater(true) };
 }
-function useShellKeys({ podium, open, folder, writable, createSermon, openLibrary, toggleLibrary, toggleFocus, focus: focus2, leaveFocus, setSheet }) {
+function useShellKeys({ podium, open: open2, folder, writable, createSermon, openLibrary, toggleLibrary, toggleFocus, focus: focus2, leaveFocus, setSheet }) {
   reactExports$1.useEffect(() => {
     const onKeyDown = (event) => {
       if (podium) return;
@@ -105070,7 +105485,7 @@ function useShellKeys({ podium, open, folder, writable, createSermon, openLibrar
       }
       if (event.shiftKey && event.key === "Enter") {
         event.preventDefault();
-        if (open) toggleFocus();
+        if (open2) toggleFocus();
         return;
       }
       if (event.shiftKey) return;
@@ -105088,7 +105503,7 @@ function useShellKeys({ podium, open, folder, writable, createSermon, openLibrar
     };
     window.addEventListener("keydown", onKeyDown);
     return () => window.removeEventListener("keydown", onKeyDown);
-  }, [createSermon, podium, folder, writable, openLibrary, toggleLibrary, open, toggleFocus, setSheet]);
+  }, [createSermon, podium, folder, writable, openLibrary, toggleLibrary, open2, toggleFocus, setSheet]);
   reactExports$1.useEffect(() => {
     if (!focus2) return;
     const onKeyDown = (event) => {
@@ -105118,6 +105533,8 @@ function useMenuCommands({ podium, folder, writable, createSermon, toggleLibrary
         showFormatPanel(!formatPanelShown);
       } else if (command2 === "focus") {
         toggleFocus();
+      } else if (command2 === "selectAll") {
+        selectAllHere();
       }
     }),
     [podium, folder, writable, createSermon, toggleLibrary, showFormatPanel, formatPanelShown, toggleFocus, setSheet]
@@ -105131,7 +105548,10 @@ function useSermonLifecycle() {
   const [lastChurch, setLastChurch] = reactExports$1.useState(null);
   const [series, setSeries] = reactExports$1.useState([]);
   const [tags, setTags] = reactExports$1.useState([]);
-  const [open, setOpen] = reactExports$1.useState(null);
+  const [open2, setOpen] = reactExports$1.useState(null);
+  const openRef = reactExports$1.useRef(null);
+  openRef.current = open2;
+  const generation = reactExports$1.useRef(0);
   const [revision, setRevision] = reactExports$1.useState(0);
   const [license, setLicense] = reactExports$1.useState(null);
   const [importing, setImporting] = reactExports$1.useState(null);
@@ -105158,6 +105578,7 @@ function useSermonLifecycle() {
   }, [refreshList]);
   reactExports$1.useEffect(() => window.api.onLibraryChanged(() => void refreshList()), [refreshList]);
   reactExports$1.useEffect(() => window.api.onLicenseChanged(setLicense), []);
+  reactExports$1.useEffect(() => window.api.onFlushRequest((done) => void keepDrafts().then(flushDrafts).finally(done)), []);
   reactExports$1.useEffect(() => {
     Promise.all([window.api.getSermonFolder(), window.api.getLicenseStatus(), window.api.listCloudFolders(), window.api.getLastOpened()]).then(async ([folderState, licenseState, clouds, lastOpened]) => {
       setFolder(folderState);
@@ -105212,9 +105633,13 @@ function useSermonLifecycle() {
     },
     [attempt, refreshList, t2]
   );
-  const openSermon = reactExports$1.useCallback(async (filePath) => {
+  const openSermon = reactExports$1.useCallback(async (filePath, options = {}) => {
+    if (!options.reload && openRef.current?.filePath === filePath) return;
     return attempt(async () => {
-      setOpen({ sermon: await window.api.readSermon(filePath), filePath });
+      await flushDrafts();
+      const sermon = await window.api.readSermon(filePath);
+      generation.current += 1;
+      setOpen({ sermon, filePath, generation: generation.current });
       setError(null);
     });
   }, [attempt]);
@@ -105291,6 +105716,7 @@ function useSermonLifecycle() {
   const deleteSermon = reactExports$1.useCallback(
     async (filePath) => {
       return attempt(async () => {
+        await flushDrafts();
         await window.api.deleteSermon(filePath);
         setOpen((current2) => current2?.filePath === filePath ? null : current2);
         await refreshList();
@@ -105334,7 +105760,7 @@ function useSermonLifecycle() {
     lastChurch,
     series,
     tags,
-    open,
+    open: open2,
     setOpen,
     revision,
     license,
@@ -105483,7 +105909,7 @@ function App() {
     lastChurch,
     series,
     tags,
-    open,
+    open: open2,
     setOpen,
     revision,
     license,
@@ -105529,13 +105955,13 @@ function App() {
     focus: focus2,
     toggleFocus,
     leaveFocus
-  } = useShellLayout(open !== null);
+  } = useShellLayout(open2 !== null);
   const [settingsRevision, setSettingsRevision] = reactExports$1.useState(0);
   const [commands, setCommands] = reactExports$1.useState(null);
   const [podium, setPodium] = reactExports$1.useState(null);
   const [reopened, setReopened] = reactExports$1.useState(0);
   const [atDoor, setAtDoor] = reactExports$1.useState(() => !document.documentElement.classList.contains("demo"));
-  const { scene, sceneView } = useDemoScenes({ open, narrow, openLibrary, setPodium, setSheet });
+  const { scene, sceneView } = useDemoScenes({ open: open2, narrow, openLibrary, setPodium, setSheet });
   const { updateShown, updateLater } = useUpdateReady();
   reactExports$1.useEffect(() => {
     void window.api.getAppSettings().then((settings) => {
@@ -105547,9 +105973,9 @@ function App() {
   }, [restoreLayout, setLanguage]);
   const writable = !license || canWrite(license);
   const preachable = !license || canPreach(license);
-  const fileReason = open ? whyReadOnly(open.sermon, t2) : null;
+  const fileReason = open2 ? whyReadOnly(open2.sermon, t2) : null;
   const editable = writable && fileReason === null;
-  useShellKeys({ podium, open: open !== null, folder, writable, createSermon, openLibrary, toggleLibrary, toggleFocus, focus: focus2, leaveFocus, setSheet });
+  useShellKeys({ podium, open: open2 !== null, folder, writable, createSermon, openLibrary, toggleLibrary, toggleFocus, focus: focus2, leaveFocus, setSheet });
   useMenuCommands({ podium, folder, writable, createSermon, toggleLibrary, showFormatPanel, formatPanelShown, toggleFocus, setSheet });
   const closeSettings = reactExports$1.useCallback(() => {
     setSheet(null);
@@ -105563,12 +105989,12 @@ function App() {
     });
   }, [showFormatPanel, setLanguage]);
   if (loading) return /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "app-loading", children: t2("Opening your library…") });
-  const podiumLayer = podium ? /* @__PURE__ */ jsxRuntimeExports.jsx(
+  const podiumLayer = podium ? /* @__PURE__ */ jsxRuntimeExports.jsx(FaultBoundary, { part: "podium", cover: true, hint: PODIUM_STOPPED, action: { label: msg("Leave"), run: () => setPodium(null) }, children: /* @__PURE__ */ jsxRuntimeExports.jsx(
     PodiumView,
     {
       sermon: podium,
       onExit: (result) => {
-        if ((result?.preached || result?.plan) && open) {
+        if ((result?.preached || result?.plan) && open2) {
           const iso = isoDate();
           const plan = result.plan;
           const blocks = plan ? podium.blocks.map((block) => block.type === "point" && plan.minutes[block.id] ? { ...block, minutes: plan.minutes[block.id] } : block) : podium.blocks;
@@ -105580,9 +106006,9 @@ function App() {
             ...result.preached ? { status: "preached", datePreached: iso } : {},
             ...telling ? { preachings: [...(podium.preachings ?? []).filter((entry) => entry.date !== iso), telling] } : {}
           };
-          setOpen({ sermon: updated, filePath: open.filePath });
+          setOpen({ sermon: updated, filePath: open2.filePath });
           setReopened((count2) => count2 + 1);
-          void window.api.writeSermon(updated, open.filePath).then((written) => {
+          void window.api.writeSermon(updated, open2.filePath).then((written) => {
             setOpen((current2) => current2 && current2.sermon.id === updated.id ? { sermon: updated, filePath: written.filePath } : current2);
             if (result.preached) void window.api.keepHistory(written.filePath, { id: updated.id, datePreached: iso });
             onSermonChanged();
@@ -105591,7 +106017,7 @@ function App() {
         setPodium(null);
       }
     }
-  ) : null;
+  ) }) : null;
   if (!folder?.path || !folder.exists || atDoor) {
     return /* @__PURE__ */ jsxRuntimeExports.jsx(
       SetupScreen,
@@ -105615,17 +106041,17 @@ function App() {
   }
   const notice = /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [
     fileReason ? /* @__PURE__ */ jsxRuntimeExports.jsx("div", { className: "notice notice--warn", role: "status", children: /* @__PURE__ */ jsxRuntimeExports.jsx("span", { className: "notice__message", children: fileReason }) }) : license ? /* @__PURE__ */ jsxRuntimeExports.jsx(SubscriptionNotice, { status: license, onChanged: setLicense, onEnterKey: () => setSheet({ kind: "key" }) }) : null,
-    /* @__PURE__ */ jsxRuntimeExports.jsx(RecoveryNotice, { refreshKey: folder.path, onOpen: (path) => void openSermon(path) })
+    /* @__PURE__ */ jsxRuntimeExports.jsx(RecoveryNotice, { refreshKey: folder.path, onOpen: (path) => void openSermon(path, { reload: true }) })
   ] });
   const cloudHome = cloudFolders.find((cloud) => folder.path?.startsWith(cloud.path));
   const whereLine = (cloudHome ? t2("Your sermons are in {folder}, synced on your own account.") : t2("Your sermons are in {folder}.")).split("{folder}");
   return /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [
     /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: shellClass, style: shellStyle, inert: podium !== null, children: [
       libraryShown && /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [
-        /* @__PURE__ */ jsxRuntimeExports.jsx(
+        /* @__PURE__ */ jsxRuntimeExports.jsx(FaultBoundary, { part: "library", hint: PART_STOPPED, action: { label: msg("Open it again"), run: () => void refreshList() }, resetKey: String(revision), children: /* @__PURE__ */ jsxRuntimeExports.jsx(
           LibraryColumn,
           {
-            openPath: open?.filePath ?? null,
+            openPath: open2?.filePath ?? null,
             onOpen: (path) => {
               void openSermon(path);
               closeDrawer();
@@ -105647,9 +106073,9 @@ function App() {
             sermons,
             series,
             tags,
-            stories: { canInsert: writable && open !== null && commands !== null, onInsert: (illustration) => commands?.insertIllustration(illustration) }
+            stories: { canInsert: writable && open2 !== null && commands !== null, onInsert: (illustration) => commands?.insertIllustration(illustration) }
           }
-        ),
+        ) }),
         !narrow && /* @__PURE__ */ jsxRuntimeExports.jsx(
           "div",
           {
@@ -105670,12 +106096,12 @@ function App() {
           onClick: closeOverlays
         }
       ),
-      open ? /* @__PURE__ */ jsxRuntimeExports.jsx(
+      open2 ? /* @__PURE__ */ jsxRuntimeExports.jsx(
         PageBoundary,
         {
-          resetKey: `${open.sermon.id}:${reopened}`,
+          resetKey: `${open2.sermon.id}:${open2.generation ?? 0}:${reopened}`,
           onReopen: () => {
-            void openSermon(open.filePath).then(() => setReopened((n2) => n2 + 1));
+            void openSermon(open2.filePath, { reload: true });
           },
           onClose: () => {
             setOpen(null);
@@ -105684,8 +106110,8 @@ function App() {
           children: /* @__PURE__ */ jsxRuntimeExports.jsx(
             EditorPane,
             {
-              sermon: open.sermon,
-              filePath: open.filePath,
+              sermon: open2.sermon,
+              filePath: open2.filePath,
               onChanged: onSermonChanged,
               onPreach: (current2, path) => {
                 setOpen({ sermon: current2, filePath: path });
@@ -105719,7 +106145,7 @@ function App() {
               formatting,
               onCreate: () => void createSermon()
             },
-            `${open.sermon.id}:${reopened}`
+            `${open2.sermon.id}:${open2.generation ?? 0}:${reopened}`
           )
         }
       ) : /* @__PURE__ */ jsxRuntimeExports.jsxs(jsxRuntimeExports.Fragment, { children: [
@@ -105784,7 +106210,7 @@ function App() {
           /* @__PURE__ */ jsxRuntimeExports.jsx("footer", { className: "editor-status editor-status--empty", "aria-hidden": "true" })
         ] })
       ] }),
-      open && (importing || error) && /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "shell__toast", children: [
+      open2 && (importing || error) && /* @__PURE__ */ jsxRuntimeExports.jsxs("div", { className: "shell__toast", children: [
         importing && /* @__PURE__ */ jsxRuntimeExports.jsx("p", { className: "app-importing", children: importing }),
         error && /* @__PURE__ */ jsxRuntimeExports.jsxs("p", { className: "app-error selectable", children: [
           error,
@@ -105792,7 +106218,7 @@ function App() {
           /* @__PURE__ */ jsxRuntimeExports.jsx("button", { type: "button", className: "link", onClick: () => setError(null), children: t2("Dismiss") })
         ] })
       ] }),
-      /* @__PURE__ */ jsxRuntimeExports.jsx(
+      /* @__PURE__ */ jsxRuntimeExports.jsx(FaultBoundary, { part: "sheet", hint: PART_STOPPED, action: { label: msg("Close"), run: () => setSheet(null) }, resetKey: sheet?.kind ?? "", children: /* @__PURE__ */ jsxRuntimeExports.jsx(
         Sheets,
         {
           folder,
@@ -105810,9 +106236,12 @@ function App() {
           onLanguage: setLanguage,
           onOpenSermon: openSermon,
           onWritePlanned: writePlanned,
-          onRefresh: refreshList
+          onRefresh: refreshList,
+          onReloadOpen: () => {
+            if (open2) void openSermon(open2.filePath, { reload: true });
+          }
         }
-      )
+      ) })
     ] }),
     podiumLayer
   ] });
@@ -105824,6 +106253,7 @@ export {
   FONT_SCHEME_BASE as F,
   IS_MAC as I,
   LANGUAGES as L,
+  PART_STOPPED as P,
   SERMON_FILE_VERSION as S,
   formatRange as a,
   LAST_VERSE_SENTINEL as b,
@@ -105847,5 +106277,7 @@ export {
   translate as t,
   reactExports$1 as u,
   describe$1 as v,
-  LanguageRoot as w
+  LanguageRoot as w,
+  FaultBoundary as x,
+  msg as y
 };
