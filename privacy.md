@@ -31,4 +31,4 @@ That is the whole list. The app has no account to sign in to, sends no usage sta
 
 ## Contact
 
-Questions about any of this: davislor@sarangbi.co.
+Questions about any of this: SarangbiLOR@Outlook.com.
