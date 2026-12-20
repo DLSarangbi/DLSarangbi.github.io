@@ -15462,7 +15462,7 @@ const es = {
   "Accent": "Acento",
   "Activate": "Activar",
   "Active, but not confirmed for a while. Connect to the internet when you can.": "Activa, pero sin confirmar desde hace un tiempo. Conéctate a internet cuando puedas.",
-  "Active, renews {date}.": "Activa, se renueva el {date}.",
+  "Active until {date}.": "Activa hasta el {date}.",
   "Active.": "Activa.",
   "Add": "Añadir",
   "Add a link": "Añadir un enlace",
@@ -17012,7 +17012,7 @@ const ko = {
   "Accent": "강조색",
   "Activate": "활성화",
   "Active, but not confirmed for a while. Connect to the internet when you can.": "활성 상태이지만 한동안 확인되지 않았습니다. 가능할 때 인터넷에 연결하세요.",
-  "Active, renews {date}.": "활성 상태, {date}에 갱신됩니다.",
+  "Active until {date}.": "활성 상태, {date}까지 유효합니다.",
   "Active.": "활성 상태.",
   "Add": "추가",
   "Add a link": "링크 추가",
@@ -18562,7 +18562,7 @@ const pt$3 = {
   "Accent": "Destaque",
   "Activate": "Ativar",
   "Active, but not confirmed for a while. Connect to the internet when you can.": "Ativa, mas sem confirmação há algum tempo. Conecte-se à internet quando puder.",
-  "Active, renews {date}.": "Ativa, renova em {date}.",
+  "Active until {date}.": "Ativa até {date}.",
   "Active.": "Ativa.",
   "Add": "Adicionar",
   "Add a link": "Adicionar um link",
@@ -20112,7 +20112,7 @@ const fr$3 = {
   "Accent": "Accent",
   "Activate": "Activer",
   "Active, but not confirmed for a while. Connect to the internet when you can.": "Actif, mais non confirmé depuis un moment. Connectez-vous à Internet quand vous pourrez.",
-  "Active, renews {date}.": "Actif, se renouvelle le {date}.",
+  "Active until {date}.": "Actif jusqu’au {date}.",
   "Active.": "Actif.",
   "Add": "Ajouter",
   "Add a link": "Ajouter un lien",
@@ -21662,7 +21662,7 @@ const de$1 = {
   "Accent": "Akzent",
   "Activate": "Aktivieren",
   "Active, but not confirmed for a while. Connect to the internet when you can.": "Aktiv, aber seit einer Weile nicht bestätigt. Gehen Sie online, wenn Sie können.",
-  "Active, renews {date}.": "Aktiv, verlängert sich am {date}.",
+  "Active until {date}.": "Aktiv bis zum {date}.",
   "Active.": "Aktiv.",
   "Add": "Hinzufügen",
   "Add a link": "Link hinzufügen",
@@ -23212,7 +23212,7 @@ const zh = {
   "Accent": "强调色",
   "Activate": "激活",
   "Active, but not confirmed for a while. Connect to the internet when you can.": "已激活，但已有一段时间未确认。请在方便时连接互联网。",
-  "Active, renews {date}.": "已激活，{date}续期。",
+  "Active until {date}.": "已激活，有效期至{date}。",
   "Active.": "已激活。",
   "Add": "添加",
   "Add a link": "添加链接",
@@ -24762,7 +24762,7 @@ const ja = {
   "Accent": "アクセント",
   "Activate": "有効にする",
   "Active, but not confirmed for a while. Connect to the internet when you can.": "有効ですが、しばらく確認できていません。できるときにインターネットに接続してください。",
-  "Active, renews {date}.": "有効です。{date}に更新されます。",
+  "Active until {date}.": "有効です。{date}まで利用できます。",
   "Active.": "有効です。",
   "Add": "追加",
   "Add a link": "リンクを追加",
@@ -26312,7 +26312,7 @@ const tl = {
   "Accent": "Accent",
   "Activate": "I-activate",
   "Active, but not confirmed for a while. Connect to the internet when you can.": "Aktibo, pero matagal nang hindi nakumpirma. Kumonekta sa internet kung maaari.",
-  "Active, renews {date}.": "Aktibo, mare-renew sa {date}.",
+  "Active until {date}.": "Aktibo hanggang {date}.",
   "Active.": "Aktibo.",
   "Add": "Idagdag",
   "Add a link": "Magdagdag ng link",
@@ -27862,7 +27862,7 @@ const id = {
   "Accent": "Aksen",
   "Activate": "Aktifkan",
   "Active, but not confirmed for a while. Connect to the internet when you can.": "Aktif, tetapi sudah lama tidak dikonfirmasi. Sambungkan ke internet bila memungkinkan.",
-  "Active, renews {date}.": "Aktif, diperpanjang {date}.",
+  "Active until {date}.": "Aktif hingga {date}.",
   "Active.": "Aktif.",
   "Add": "Tambah",
   "Add a link": "Tambah tautan",
@@ -29412,7 +29412,7 @@ const ru = {
   "Accent": "Акцент",
   "Activate": "Активировать",
   "Active, but not confirmed for a while. Connect to the internet when you can.": "Активен, но давно не подтверждался. Подключитесь к интернету, когда сможете.",
-  "Active, renews {date}.": "Активен, продление {date}.",
+  "Active until {date}.": "Активен до {date}.",
   "Active.": "Активен.",
   "Add": "Добавить",
   "Add a link": "Добавить ссылку",
@@ -30962,7 +30962,7 @@ const sw = {
   "Accent": "Msisitizo",
   "Activate": "Wezesha",
   "Active, but not confirmed for a while. Connect to the internet when you can.": "Inatumika, lakini haijathibitishwa kwa muda. Unganisha kwenye intaneti uwezapo.",
-  "Active, renews {date}.": "Inatumika, inahuishwa {date}.",
+  "Active until {date}.": "Inatumika hadi {date}.",
   "Active.": "Inatumika.",
   "Add": "Ongeza",
   "Add a link": "Ongeza kiungo",
@@ -32431,7 +32431,7 @@ const vi$2 = {
   "Accent": "Màu nhấn",
   "Activate": "Kích hoạt",
   "Active, but not confirmed for a while. Connect to the internet when you can.": "Đang hoạt động, nhưng đã lâu chưa được xác nhận. Hãy kết nối internet khi có thể.",
-  "Active, renews {date}.": "Đang hoạt động, gia hạn {date}.",
+  "Active until {date}.": "Đang hoạt động đến {date}.",
   "Active.": "Đang hoạt động.",
   "Add": "Thêm",
   "Add a block": "Thêm một khối",
@@ -33981,7 +33981,7 @@ const uk = {
   "Accent": "Акцент",
   "Activate": "Активувати",
   "Active, but not confirmed for a while. Connect to the internet when you can.": "Активний, але давно не підтверджений. Під’єднайтеся до інтернету, коли зможете.",
-  "Active, renews {date}.": "Активний, поновлюється {date}.",
+  "Active until {date}.": "Активний до {date}.",
   "Active.": "Активний.",
   "Add": "Додати",
   "Add a block": "Додати блок",
@@ -35612,7 +35612,7 @@ const zhHant = {
   "Accent": "強調色",
   "Activate": "啟用",
   "Active, but not confirmed for a while. Connect to the internet when you can.": "已啟用，但已有一段時間未確認。請在方便時連線網際網路。",
-  "Active, renews {date}.": "已啟用，{date}續期。",
+  "Active until {date}.": "已啟用，有效期至{date}。",
   "Active.": "已啟用。",
   "Add": "新增",
   "Add a link": "新增連結",
@@ -102113,9 +102113,9 @@ function PodiumView({ sermon, onExit }) {
     }
   );
 }
-const CHECKOUT_URL = "https://sarangbi.lemonsqueezy.com/checkout/buy/58a09bd1-6ce5-48c1-bd92-9d39316682b8";
-const MANAGE_URL = "https://sarangbi.lemonsqueezy.com/billing";
-const SUPPORT_EMAIL = "davislor@sarangbi.co";
+const CHECKOUT_URL = "https://buy.polar.sh/polar_cl_Ce2RQbe8FwaydUJ0nZSr2KChaidBcII3Zy4rY3RQcgK";
+const MANAGE_URL = "https://polar.sh/sarangbi/portal";
+const SUPPORT_EMAIL = "SarangbiLOR@Outlook.com";
 const DEVICE_CAP = 3;
 function SubscriptionNotice({ status, onChanged, onEnterKey }) {
   const t2 = useT();
@@ -104432,7 +104432,7 @@ function describeLicense(status, t2, locale) {
   if (!status) return t2("Checking…");
   switch (status.state) {
     case "active":
-      return status.expiresAt ? t2("Active, renews {date}.", { date: new Date(status.expiresAt).toLocaleDateString(locale, { year: "numeric", month: "long", day: "numeric" }) }) : t2("Active.");
+      return status.expiresAt ? t2("Active until {date}.", { date: new Date(status.expiresAt).toLocaleDateString(locale, { year: "numeric", month: "long", day: "numeric" }) }) : t2("Active.");
     case "stale":
       return t2("Active, but not confirmed for a while. Connect to the internet when you can.");
     case "read_only":

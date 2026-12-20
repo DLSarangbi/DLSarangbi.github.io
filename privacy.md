@@ -7,7 +7,7 @@ SermonDesk is written to keep your sermons on your own computer, and this page s
 Everything the app sends over the internet, and what is in it.
 
 <!-- @subscription -->
-- **The subscription check.** When the app starts, and at most once a day after that, it sends your subscription key, and the store's own number for this computer's activation, to Lemon Squeezy, the company that handles payments, and reads back whether the subscription is current. When you enter a key, the request also carries the name of this computer (the name the computer gives itself), so you can tell your computers apart on the billing page; deactivating a computer sends the key and that number. Nothing about your sermons goes with it, and the app carries on for thirty days without an answer.
+- **The subscription check.** When the app starts, and at most once a day after that, it sends your subscription key, and the store's own number for this computer's activation, to Polar, the company that handles payments, and reads back whether the subscription is current. A key bought before the store moved to Polar is, until the end of 2026, sent to Lemon Squeezy as well, which handled payments before, with the same two things and nothing more. When you enter a key, the request also carries the name of this computer (the name the computer gives itself), so you can tell your computers apart on the billing page; deactivating a computer sends the key and that number. Nothing about your sermons goes with it, and the app carries on for thirty days without an answer.
 <!-- @end-subscription -->
 <!-- @sunset -->
 - **No subscription check.** SermonDesk no longer asks for a subscription, so it sends nothing to a store: no key, no computer name, nothing at all.
@@ -16,7 +16,7 @@ Everything the app sends over the internet, and what is in it.
 - **The voice, when you ask for it.** The first time you click Dictate, or choose the more accurate voice, the app downloads what it needs to understand speech from Hugging Face, a site that hosts such files, <!-- @voice-quick --> or <!-- @voice-fine -->, and keeps it. After that, dictation runs on this computer, and nothing you say leaves it.
 - **A spelling dictionary, sometimes, on Windows.** On a Mac the app uses the spellchecker built into the system and downloads nothing. On Windows it uses Windows’s own spellchecker for the languages Windows has; for a spelling language Windows does not have, the app’s browser engine downloads a dictionary for it from Google the first time it is needed. Nothing you write goes with the request.
 <!-- @subscription -->
-- **When you buy.** The checkout is Lemon Squeezy's page, in your own browser, under their privacy policy. We receive your name, your email and what you bought, and use them to send your key and to reach you about the software. We do not sell or share them.
+- **When you buy.** The checkout is Polar's page, in your own browser, under their privacy policy. We receive your name, your email and what you bought, and use them to send your key and to reach you about the software. We do not sell or share them.
 <!-- @end-subscription -->
 - **When you contact us.** Contact us opens your own mail program with a message to us and the version in its subject. What you send, the log included, is your choice.
 
